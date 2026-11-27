@@ -41,6 +41,8 @@ PUBLIC_FIELDS = (
     "description", "objective", "mechanism", "home", "code_urls",
     "source_version", "code_status",
 )
+# Collective names need grouping so BibTeX does not interpret them as people.
+COLLECTIVE_AUTHORS = frozenset({"KMed Team at NAVER"})
 
 
 def validate_date(value: str, field: str, allow_empty: bool = False) -> None:
@@ -146,12 +148,18 @@ def arxiv_identifier(record: dict) -> str:
     return match.group(1) if match else ""
 
 
+def bibtex_author(author: str) -> str:
+    """Preserve known collective names as a single BibTeX author."""
+    escaped = bibtex_text(author)
+    return "{" + escaped + "}" if author in COLLECTIVE_AUTHORS else escaped
+
+
 def make_bibtex(record: dict) -> str:
     """Export only known metadata; @misc also supports software and web sources."""
     key = "opd_" + record["paper_id"].encode("utf-8").hex()
     fields = [f"  title = {{{{{bibtex_text(record['title'])}}}}}"]
     if record["authors"]:
-        authors = " and ".join(bibtex_text(author) for author in record["authors"])
+        authors = " and ".join(bibtex_author(author) for author in record["authors"])
         fields.append(f"  author = {{{authors}}}")
     fields.append(f"  year = {{{record['year']}}}")
     if record["paper_url"]:
