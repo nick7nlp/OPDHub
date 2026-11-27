@@ -9,10 +9,10 @@ and applications. Research questions connect the topics; each paper includes
 a concise contribution description and links to its source and available code.
 
 - Search titles, authors, methods, and exact paper identifiers. Press `/` to search.
-- Choose a topic, then refine by mechanism and year.
+- Choose a topic, then refine by paper role and year.
 - Copy individual citations or export the visible results as BibTeX.
-- Browse the complete collection without JavaScript. Search and filters also
-  work from the embedded catalog when the separate data request fails.
+- Browse the complete collection without JavaScript. Interactive search,
+  filters, and citation export use the same catalog embedded in the page.
 
 The interface uses a compact reading layout with a persistent topic index on
 desktop and a horizontal topic bar on mobile. All fonts and assets are local

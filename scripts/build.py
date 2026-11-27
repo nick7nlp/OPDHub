@@ -42,7 +42,11 @@ PUBLIC_FIELDS = (
     "source_version", "code_status",
 )
 # Collective names need grouping so BibTeX does not interpret them as people.
-COLLECTIVE_AUTHORS = frozenset({"KMed Team at NAVER"})
+COLLECTIVE_AUTHORS = frozenset({
+    "Gemma Team", "DeepSeek-AI", "Xiaomi LLM-Core Team", "Foundation Model Team",
+    "TaoLive AIGC LLM Team", "SAIL Model Team", "RadixArk", "Thinking Machines Lab",
+    "KMed Team at NAVER",
+})
 
 
 def validate_date(value: str, field: str, allow_empty: bool = False) -> None:
@@ -135,6 +139,7 @@ def bibtex_text(value: str) -> str:
         "\\": r"\textbackslash{}", "{": r"\{", "}": r"\}",
         "&": r"\&", "%": r"\%", "$": r"\$", "#": r"\#", "_": r"\_",
         "~": r"\textasciitilde{}", "^": r"\textasciicircum{}",
+        "π": r"$\pi$", "𝒳": r"$\mathcal{X}$",
     }
     return "".join(substitutions.get(char, char) for char in value)
 

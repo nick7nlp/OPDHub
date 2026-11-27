@@ -2,8 +2,6 @@
 (function () {
   'use strict';
 
-  const scriptVersion = new URL(document.currentScript.src).searchParams.get('v') || '';
-  const PAPERS_URL = `static/data/papers.json?v=${encodeURIComponent(scriptVersion)}`;
   const paperToCard = new Map();
   const active = { section: new Set(), mechanism: new Set(), year: new Set() };
   let allPapers = [];
@@ -214,26 +212,11 @@
       paperToCard.set(card.dataset.paperId, card);
       embedded.push(JSON.parse(card.dataset.paper));
     });
-    // Start from the static records immediately, including offline and slow-network visits.
+    // Use the records rendered in this page so filtering and citations share one snapshot.
     buildIndex(embedded);
     bindFilters();
     bindCitations();
     document.body.classList.add('js-ready');
     applyFilter();
-    fetch(PAPERS_URL).then(response => {
-      if (!response.ok) throw new Error(`Catalog HTTP ${response.status}`);
-      return response.json();
-    }).then(data => {
-      const papers = Array.isArray(data) ? data : data.papers;
-      const ids = new Set(papers.map(p => p.paper_id));
-      if (papers.length !== paperToCard.size || ids.size !== papers.length ||
-          papers.some(p => !paperToCard.has(p.paper_id))) {
-        throw new Error('Catalog and page snapshots differ');
-      }
-      buildIndex(papers);
-      applyFilter();
-    }).catch(error => {
-      console.warn('Using the embedded paper catalog:', error.message);
-    });
   });
 })();

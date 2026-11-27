@@ -260,7 +260,7 @@
       "paper_url": "https://arxiv.org/abs/2306.08543",
       "description": "MiniLLM targets sequence-level reverse KL using student-generated responses and teacher probabilities. Its update separates an immediate full-vocabulary term from estimated future effects, with teacher-mixed sampling and other stabilizers; its reported evaluation centers on instruction following, not a general rule favoring reverse KL.",
       "objective": "Minimize sequence-level student-to-teacher reverse KL using a decomposed gradient with an immediate conditional term and a future-return policy-gradient term; training also includes a pretraining language-model loss.",
-      "mechanism": "direct_opd",
+      "mechanism": "hybrid_opd",
       "home": "4",
       "code_urls": [
         "https://github.com/microsoft/LMOps/tree/main/minillm"
@@ -761,7 +761,7 @@
       "arxiv_id": "2408.00118",
       "latest_version": "2408.00118v3",
       "year_month": "2024-07",
-      "bibtex": "@misc{opd_323430382e3030313138,\n  title = {{Gemma 2: Improving Open Language Models at a Practical Size}},\n  author = {Gemma Team and Riviere, Morgane and Pathak, Shreya and Sessa, Pier Giuseppe and Hardin, Cassidy and Bhupatiraju, Surya and Hussenot, Léonard and Mesnard, Thomas and Shahriari, Bobak and Ramé, Alexandre and Ferret, Johan and Liu, Peter and Tafti, Pouya and Friesen, Abe and Casbon, Michelle and Ramos, Sabela and Kumar, Ravin and Lan, Charline Le and Jerome, Sammy and Tsitsulin, Anton and Vieillard, Nino and Stanczyk, Piotr and Girgin, Sertan and Momchev, Nikola and Hoffman, Matt and Thakoor, Shantanu and Grill, Jean-Bastien and Neyshabur, Behnam and Bachem, Olivier and Walton, Alanna and Severyn, Aliaksei and Parrish, Alicia and Ahmad, Aliya and Hutchison, Allen and Abdagic, Alvin and Carl, Amanda and Shen, Amy and Brock, Andy and Coenen, Andy and Laforge, Anthony and Paterson, Antonia and Bastian, Ben and Piot, Bilal and Wu, Bo and Royal, Brandon and Chen, Charlie and Kumar, Chintu and Perry, Chris and Welty, Chris and Choquette-Choo, Christopher A. and Sinopalnikov, Danila and Weinberger, David and Vijaykumar, Dimple and Rogozińska, Dominika and Herbison, Dustin and Bandy, Elisa and Wang, Emma and Noland, Eric and Moreira, Erica and Senter, Evan and Eltyshev, Evgenii and Visin, Francesco and Rasskin, Gabriel and Wei, Gary and Cameron, Glenn and Martins, Gus and Hashemi, Hadi and Klimczak-Plucińska, Hanna and Batra, Harleen and Dhand, Harsh and Nardini, Ivan and Mein, Jacinda and Zhou, Jack and Svensson, James and Stanway, Jeff and Chan, Jetha and Zhou, Jin Peng and Carrasqueira, Joana and Iljazi, Joana and Becker, Jocelyn and Fernandez, Joe and van Amersfoort, Joost and Gordon, Josh and Lipschultz, Josh and Newlan, Josh and Ji, Ju-yeong and Mohamed, Kareem and Badola, Kartikeya and Black, Kat and Millican, Katie and McDonell, Keelin and Nguyen, Kelvin and Sodhia, Kiranbir and Greene, Kish and Sjoesund, Lars Lowe and Usui, Lauren and Sifre, Laurent and Heuermann, Lena and Lago, Leticia and McNealus, Lilly and Soares, Livio Baldini and Kilpatrick, Logan and Dixon, Lucas and Martins, Luciano and Reid, Machel and Singh, Manvinder and Iverson, Mark and Görner, Martin and Velloso, Mat and Wirth, Mateo and Davidow, Matt and Miller, Matt and Rahtz, Matthew and Watson, Matthew and Risdal, Meg and Kazemi, Mehran and Moynihan, Michael and Zhang, Ming and Kahng, Minsuk and Park, Minwoo and Rahman, Mofi and Khatwani, Mohit and Dao, Natalie and Bardoliwalla, Nenshad and Devanathan, Nesh and Dumai, Neta and Chauhan, Nilay and Wahltinez, Oscar and Botarda, Pankil and Barnes, Parker and Barham, Paul and Michel, Paul and Jin, Pengchong and Georgiev, Petko and Culliton, Phil and Kuppala, Pradeep and Comanescu, Ramona and Merhej, Ramona and Jana, Reena and Rokni, Reza Ardeshir and Agarwal, Rishabh and Mullins, Ryan and Saadat, Samaneh and Carthy, Sara Mc and Cogan, Sarah and Perrin, Sarah and Arnold, Sébastien M. R. and Krause, Sebastian and Dai, Shengyang and Garg, Shruti and Sheth, Shruti and Ronstrom, Sue and Chan, Susan and Jordan, Timothy and Yu, Ting and Eccles, Tom and Hennigan, Tom and Kocisky, Tomas and Doshi, Tulsee and Jain, Vihan and Yadav, Vikas and Meshram, Vilobh and Dharmadhikari, Vishal and Barkley, Warren and Wei, Wei and Ye, Wenming and Han, Woohyun and Kwon, Woosuk and Xu, Xiang and Shen, Zhe and Gong, Zhitao and Wei, Zichuan and Cotruta, Victor and Kirk, Phoebe and Rao, Anand and Giang, Minh and Peran, Ludovic and Warkentin, Tris and Collins, Eli and Barral, Joelle and Ghahramani, Zoubin and Hadsell, Raia and Sculley, D. and Banks, Jeanine and Dragan, Anca and Petrov, Slav and Vinyals, Oriol and Dean, Jeff and Hassabis, Demis and Kavukcuoglu, Koray and Farabet, Clement and Buchatskaya, Elena and Borgeaud, Sebastian and Fiedel, Noah and Joulin, Armand and Kenealy, Kathleen and Dadashi, Robert and Andreev, Alek},\n  year = {2024},\n  url = {https://arxiv.org/abs/2408.00118},\n  eprint = {2408.00118},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323430382e3030313138,\n  title = {{Gemma 2: Improving Open Language Models at a Practical Size}},\n  author = {{Gemma Team} and Riviere, Morgane and Pathak, Shreya and Sessa, Pier Giuseppe and Hardin, Cassidy and Bhupatiraju, Surya and Hussenot, Léonard and Mesnard, Thomas and Shahriari, Bobak and Ramé, Alexandre and Ferret, Johan and Liu, Peter and Tafti, Pouya and Friesen, Abe and Casbon, Michelle and Ramos, Sabela and Kumar, Ravin and Lan, Charline Le and Jerome, Sammy and Tsitsulin, Anton and Vieillard, Nino and Stanczyk, Piotr and Girgin, Sertan and Momchev, Nikola and Hoffman, Matt and Thakoor, Shantanu and Grill, Jean-Bastien and Neyshabur, Behnam and Bachem, Olivier and Walton, Alanna and Severyn, Aliaksei and Parrish, Alicia and Ahmad, Aliya and Hutchison, Allen and Abdagic, Alvin and Carl, Amanda and Shen, Amy and Brock, Andy and Coenen, Andy and Laforge, Anthony and Paterson, Antonia and Bastian, Ben and Piot, Bilal and Wu, Bo and Royal, Brandon and Chen, Charlie and Kumar, Chintu and Perry, Chris and Welty, Chris and Choquette-Choo, Christopher A. and Sinopalnikov, Danila and Weinberger, David and Vijaykumar, Dimple and Rogozińska, Dominika and Herbison, Dustin and Bandy, Elisa and Wang, Emma and Noland, Eric and Moreira, Erica and Senter, Evan and Eltyshev, Evgenii and Visin, Francesco and Rasskin, Gabriel and Wei, Gary and Cameron, Glenn and Martins, Gus and Hashemi, Hadi and Klimczak-Plucińska, Hanna and Batra, Harleen and Dhand, Harsh and Nardini, Ivan and Mein, Jacinda and Zhou, Jack and Svensson, James and Stanway, Jeff and Chan, Jetha and Zhou, Jin Peng and Carrasqueira, Joana and Iljazi, Joana and Becker, Jocelyn and Fernandez, Joe and van Amersfoort, Joost and Gordon, Josh and Lipschultz, Josh and Newlan, Josh and Ji, Ju-yeong and Mohamed, Kareem and Badola, Kartikeya and Black, Kat and Millican, Katie and McDonell, Keelin and Nguyen, Kelvin and Sodhia, Kiranbir and Greene, Kish and Sjoesund, Lars Lowe and Usui, Lauren and Sifre, Laurent and Heuermann, Lena and Lago, Leticia and McNealus, Lilly and Soares, Livio Baldini and Kilpatrick, Logan and Dixon, Lucas and Martins, Luciano and Reid, Machel and Singh, Manvinder and Iverson, Mark and Görner, Martin and Velloso, Mat and Wirth, Mateo and Davidow, Matt and Miller, Matt and Rahtz, Matthew and Watson, Matthew and Risdal, Meg and Kazemi, Mehran and Moynihan, Michael and Zhang, Ming and Kahng, Minsuk and Park, Minwoo and Rahman, Mofi and Khatwani, Mohit and Dao, Natalie and Bardoliwalla, Nenshad and Devanathan, Nesh and Dumai, Neta and Chauhan, Nilay and Wahltinez, Oscar and Botarda, Pankil and Barnes, Parker and Barham, Paul and Michel, Paul and Jin, Pengchong and Georgiev, Petko and Culliton, Phil and Kuppala, Pradeep and Comanescu, Ramona and Merhej, Ramona and Jana, Reena and Rokni, Reza Ardeshir and Agarwal, Rishabh and Mullins, Ryan and Saadat, Samaneh and Carthy, Sara Mc and Cogan, Sarah and Perrin, Sarah and Arnold, Sébastien M. R. and Krause, Sebastian and Dai, Shengyang and Garg, Shruti and Sheth, Shruti and Ronstrom, Sue and Chan, Susan and Jordan, Timothy and Yu, Ting and Eccles, Tom and Hennigan, Tom and Kocisky, Tomas and Doshi, Tulsee and Jain, Vihan and Yadav, Vikas and Meshram, Vilobh and Dharmadhikari, Vishal and Barkley, Warren and Wei, Wei and Ye, Wenming and Han, Woohyun and Kwon, Woosuk and Xu, Xiang and Shen, Zhe and Gong, Zhitao and Wei, Zichuan and Cotruta, Victor and Kirk, Phoebe and Rao, Anand and Giang, Minh and Peran, Ludovic and Warkentin, Tris and Collins, Eli and Barral, Joelle and Ghahramani, Zoubin and Hadsell, Raia and Sculley, D. and Banks, Jeanine and Dragan, Anca and Petrov, Slav and Vinyals, Oriol and Dean, Jeff and Hassabis, Demis and Kavukcuoglu, Koray and Farabet, Clement and Buchatskaya, Elena and Borgeaud, Sebastian and Fiedel, Noah and Joulin, Armand and Kenealy, Kathleen and Dadashi, Robert and Andreev, Alek},\n  year = {2024},\n  url = {https://arxiv.org/abs/2408.00118},\n  eprint = {2408.00118},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2409.19256",
@@ -1069,7 +1069,7 @@
       "arxiv_id": "2501.12948",
       "latest_version": "2501.12948v2",
       "year_month": "2025-01",
-      "bibtex": "@misc{opd_323530312e3132393438,\n  title = {{DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning}},\n  author = {DeepSeek-AI and Guo, Daya and Yang, Dejian and Zhang, Haowei and Song, Junxiao and Wang, Peiyi and Zhu, Qihao and Xu, Runxin and Zhang, Ruoyu and Ma, Shirong and Bi, Xiao and Zhang, Xiaokang and Yu, Xingkai and Wu, Yu and Wu, Z. F. and Gou, Zhibin and Shao, Zhihong and Li, Zhuoshu and Gao, Ziyi and Liu, Aixin and Xue, Bing and Wang, Bingxuan and Wu, Bochao and Feng, Bei and Lu, Chengda and Zhao, Chenggang and Deng, Chengqi and Zhang, Chenyu and Ruan, Chong and Dai, Damai and Chen, Deli and Ji, Dongjie and Li, Erhang and Lin, Fangyun and Dai, Fucong and Luo, Fuli and Hao, Guangbo and Chen, Guanting and Li, Guowei and Zhang, H. and Bao, Han and Xu, Hanwei and Wang, Haocheng and Ding, Honghui and Xin, Huajian and Gao, Huazuo and Qu, Hui and Li, Hui and Guo, Jianzhong and Li, Jiashi and Wang, Jiawei and Chen, Jingchang and Yuan, Jingyang and Qiu, Junjie and Li, Junlong and Cai, J. L. and Ni, Jiaqi and Liang, Jian and Chen, Jin and Dong, Kai and Hu, Kai and Gao, Kaige and Guan, Kang and Huang, Kexin and Yu, Kuai and Wang, Lean and Zhang, Lecong and Zhao, Liang and Wang, Litong and Zhang, Liyue and Xu, Lei and Xia, Leyi and Zhang, Mingchuan and Zhang, Minghua and Tang, Minghui and Li, Meng and Wang, Miaojun and Li, Mingming and Tian, Ning and Huang, Panpan and Zhang, Peng and Wang, Qiancheng and Chen, Qinyu and Du, Qiushi and Ge, Ruiqi and Zhang, Ruisong and Pan, Ruizhe and Wang, Runji and Chen, R. J. and Jin, R. L. and Chen, Ruyi and Lu, Shanghao and Zhou, Shangyan and Chen, Shanhuang and Ye, Shengfeng and Wang, Shiyu and Yu, Shuiping and Zhou, Shunfeng and Pan, Shuting and Li, S. S. and Zhou, Shuang and Wu, Shaoqing and Ye, Shengfeng and Yun, Tao and Pei, Tian and Sun, Tianyu and Wang, T. and Zeng, Wangding and Zhao, Wanjia and Liu, Wen and Liang, Wenfeng and Gao, Wenjun and Yu, Wenqin and Zhang, Wentao and Xiao, W. L. and An, Wei and Liu, Xiaodong and Wang, Xiaohan and Chen, Xiaokang and Nie, Xiaotao and Cheng, Xin and Liu, Xin and Xie, Xin and Liu, Xingchao and Yang, Xinyu and Li, Xinyuan and Su, Xuecheng and Lin, Xuheng and Li, X. Q. and Jin, Xiangyue and Shen, Xiaojin and Chen, Xiaosha and Sun, Xiaowen and Wang, Xiaoxiang and Song, Xinnan and Zhou, Xinyi and Wang, Xianzu and Shan, Xinxia and Li, Y. K. and Wang, Y. Q. and Wei, Y. X. and Zhang, Yang and Xu, Yanhong and Li, Yao and Zhao, Yao and Sun, Yaofeng and Wang, Yaohui and Yu, Yi and Zhang, Yichao and Shi, Yifan and Xiong, Yiliang and He, Ying and Piao, Yishi and Wang, Yisong and Tan, Yixuan and Ma, Yiyang and Liu, Yiyuan and Guo, Yongqiang and Ou, Yuan and Wang, Yuduan and Gong, Yue and Zou, Yuheng and He, Yujia and Xiong, Yunfan and Luo, Yuxiang and You, Yuxiang and Liu, Yuxuan and Zhou, Yuyang and Zhu, Y. X. and Xu, Yanhong and Huang, Yanping and Li, Yaohui and Zheng, Yi and Zhu, Yuchen and Ma, Yunxian and Tang, Ying and Zha, Yukun and Yan, Yuting and Ren, Z. Z. and Ren, Zehui and Sha, Zhangli and Fu, Zhe and Xu, Zhean and Xie, Zhenda and Zhang, Zhengyan and Hao, Zhewen and Ma, Zhicheng and Yan, Zhigang and Wu, Zhiyu and Gu, Zihui and Zhu, Zijia and Liu, Zijun and Li, Zilin and Xie, Ziwei and Song, Ziyang and Pan, Zizheng and Huang, Zhen and Xu, Zhipeng and Zhang, Zhongyu and Zhang, Zhen},\n  year = {2025},\n  url = {https://arxiv.org/abs/2501.12948},\n  eprint = {2501.12948},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323530312e3132393438,\n  title = {{DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning}},\n  author = {{DeepSeek-AI} and Guo, Daya and Yang, Dejian and Zhang, Haowei and Song, Junxiao and Wang, Peiyi and Zhu, Qihao and Xu, Runxin and Zhang, Ruoyu and Ma, Shirong and Bi, Xiao and Zhang, Xiaokang and Yu, Xingkai and Wu, Yu and Wu, Z. F. and Gou, Zhibin and Shao, Zhihong and Li, Zhuoshu and Gao, Ziyi and Liu, Aixin and Xue, Bing and Wang, Bingxuan and Wu, Bochao and Feng, Bei and Lu, Chengda and Zhao, Chenggang and Deng, Chengqi and Zhang, Chenyu and Ruan, Chong and Dai, Damai and Chen, Deli and Ji, Dongjie and Li, Erhang and Lin, Fangyun and Dai, Fucong and Luo, Fuli and Hao, Guangbo and Chen, Guanting and Li, Guowei and Zhang, H. and Bao, Han and Xu, Hanwei and Wang, Haocheng and Ding, Honghui and Xin, Huajian and Gao, Huazuo and Qu, Hui and Li, Hui and Guo, Jianzhong and Li, Jiashi and Wang, Jiawei and Chen, Jingchang and Yuan, Jingyang and Qiu, Junjie and Li, Junlong and Cai, J. L. and Ni, Jiaqi and Liang, Jian and Chen, Jin and Dong, Kai and Hu, Kai and Gao, Kaige and Guan, Kang and Huang, Kexin and Yu, Kuai and Wang, Lean and Zhang, Lecong and Zhao, Liang and Wang, Litong and Zhang, Liyue and Xu, Lei and Xia, Leyi and Zhang, Mingchuan and Zhang, Minghua and Tang, Minghui and Li, Meng and Wang, Miaojun and Li, Mingming and Tian, Ning and Huang, Panpan and Zhang, Peng and Wang, Qiancheng and Chen, Qinyu and Du, Qiushi and Ge, Ruiqi and Zhang, Ruisong and Pan, Ruizhe and Wang, Runji and Chen, R. J. and Jin, R. L. and Chen, Ruyi and Lu, Shanghao and Zhou, Shangyan and Chen, Shanhuang and Ye, Shengfeng and Wang, Shiyu and Yu, Shuiping and Zhou, Shunfeng and Pan, Shuting and Li, S. S. and Zhou, Shuang and Wu, Shaoqing and Ye, Shengfeng and Yun, Tao and Pei, Tian and Sun, Tianyu and Wang, T. and Zeng, Wangding and Zhao, Wanjia and Liu, Wen and Liang, Wenfeng and Gao, Wenjun and Yu, Wenqin and Zhang, Wentao and Xiao, W. L. and An, Wei and Liu, Xiaodong and Wang, Xiaohan and Chen, Xiaokang and Nie, Xiaotao and Cheng, Xin and Liu, Xin and Xie, Xin and Liu, Xingchao and Yang, Xinyu and Li, Xinyuan and Su, Xuecheng and Lin, Xuheng and Li, X. Q. and Jin, Xiangyue and Shen, Xiaojin and Chen, Xiaosha and Sun, Xiaowen and Wang, Xiaoxiang and Song, Xinnan and Zhou, Xinyi and Wang, Xianzu and Shan, Xinxia and Li, Y. K. and Wang, Y. Q. and Wei, Y. X. and Zhang, Yang and Xu, Yanhong and Li, Yao and Zhao, Yao and Sun, Yaofeng and Wang, Yaohui and Yu, Yi and Zhang, Yichao and Shi, Yifan and Xiong, Yiliang and He, Ying and Piao, Yishi and Wang, Yisong and Tan, Yixuan and Ma, Yiyang and Liu, Yiyuan and Guo, Yongqiang and Ou, Yuan and Wang, Yuduan and Gong, Yue and Zou, Yuheng and He, Yujia and Xiong, Yunfan and Luo, Yuxiang and You, Yuxiang and Liu, Yuxuan and Zhou, Yuyang and Zhu, Y. X. and Xu, Yanhong and Huang, Yanping and Li, Yaohui and Zheng, Yi and Zhu, Yuchen and Ma, Yunxian and Tang, Ying and Zha, Yukun and Yan, Yuting and Ren, Z. Z. and Ren, Zehui and Sha, Zhangli and Fu, Zhe and Xu, Zhean and Xie, Zhenda and Zhang, Zhengyan and Hao, Zhewen and Ma, Zhicheng and Yan, Zhigang and Wu, Zhiyu and Gu, Zihui and Zhu, Zijia and Liu, Zijun and Li, Zilin and Xie, Ziwei and Song, Ziyang and Pan, Zizheng and Huang, Zhen and Xu, Zhipeng and Zhang, Zhongyu and Zhang, Zhen},\n  year = {2025},\n  url = {https://arxiv.org/abs/2501.12948},\n  eprint = {2501.12948},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2502.02671",
@@ -1442,7 +1442,7 @@
       "code_status": "Official implementation recipe",
       "arxiv_id": null,
       "year_month": "2025-10",
-      "bibtex": "@misc{opd_6c75323032356f6e706f6c696379,\n  title = {{On-Policy Distillation}},\n  author = {Kevin Lu and Thinking Machines Lab},\n  year = {2025},\n  url = {https://www.thinkingmachines.ai/blog/on-policy-distillation/}\n}"
+      "bibtex": "@misc{opd_6c75323032356f6e706f6c696379,\n  title = {{On-Policy Distillation}},\n  author = {Kevin Lu and {Thinking Machines Lab}},\n  year = {2025},\n  url = {https://www.thinkingmachines.ai/blog/on-policy-distillation/}\n}"
     },
     {
       "paper_id": "2510.23497",
@@ -1546,7 +1546,7 @@
       "paper_id": "2601.02780",
       "title": "MiMo-V2-Flash Technical Report",
       "authors": [
-        "Core Team",
+        "Xiaomi LLM-Core Team",
         "Xiao, Bangjun",
         "Xia, Bingquan",
         "Yang, Bo",
@@ -1688,7 +1688,7 @@
       "arxiv_id": "2601.02780",
       "latest_version": "2601.02780v2",
       "year_month": "2026-01",
-      "bibtex": "@misc{opd_323630312e3032373830,\n  title = {{MiMo-V2-Flash Technical Report}},\n  author = {Core Team and Xiao, Bangjun and Xia, Bingquan and Yang, Bo and Gao, Bofei and Shen, Bowen and Zhang, Chen and He, Chenhong and Lou, Chiheng and Luo, Fuli and Wang, Gang and Xie, Gang and Zhang, Hailin and Lv, Hanglong and Li, Hanyu and Chen, Heyu and Xu, Hongshen and Zhang, Houbin and Liu, Huaqiu and Duo, Jiangshan and Wei, Jianyu and Xiao, Jiebao and Dong, Jinhao and Shi, Jun and Hu, Junhao and Bao, Kainan and Zhou, Kang and Li, Lei and Zhao, Liang and Zhang, Linghao and Li, Peidian and Chen, Qianli and Liu, Shaohui and Yu, Shihua and Cao, Shijie and Chen, Shimao and Yu, Shouqiu and Liu, Shuo and Zhou, Tianling and Su, Weijiang and Wang, Weikun and Ma, Wenhan and Deng, Xiangwei and Mao, Bohan and Ye, Bowen and Cai, Can and Wang, Chenghua and Zhu, Chengxuan and Ma, Chong and Chen, Chun and Li, Chunan and Zhu, Dawei and Xiao, Deshan and Zhang, Dong and Zhang, Duo and Liu, Fangyue and Yang, Feiyu and Shi, Fengyuan and Wang, Guoan and Tian, Hao and Wu, Hao and Qu, Heng and Yi, Hongfei and An, Hongxu and Guan, Hongyi and Zhang, Xing and Song, Yifan and Yan, Yihan and Zhao, Yihao and Lai, Yingchun and Gao, Yizhao and Cheng, Yu and Tian, Yuanyuan and Wang, Yudong and Tang, Zhen and Tang, Zhengju and Wen, Zhengtao and Song, Zhichao and Zheng, Zhixian and Jiang, Zihan and Wen, Jian and Sun, Jiarui and Li, Jiawei and Xue, Jinlong and Xia, Jun and Fang, Kai and Zhu, Menghang and Chen, Nuo and Tu, Qian and Zhang, Qihao and Wang, Qiying and Li, Rang and Ma, Rui and Zhang, Shaolei and Wang, Shengfan and Li, Shicheng and Gu, Shuhao and Ren, Shuhuai and Deng, Sirui and Guo, Tao and Lu, Tianyang and Zhuang, Weiji and Zhang, Weikang and Xiong, Weimin and Huang, Wenshan and Yang, Wenyu and Zhang, Xin and Yong, Xing and Wang, Xu and Xie, Xueyang and Jiang, Yilin and Yang, Yixin and He, Yongzhe and Tu, Yu and Dong, Yuanliang and Liu, Yuchen and Ma, Yue and Yu, Yue and Xiang, Yuxing and Huang, Zhaojun and Lin, Zhenru and Xu, Zhipeng and Chen, Zhiyang and Deng, Zhonghua and Zhang, Zihan and Yue, Zihao},\n  year = {2026},\n  url = {https://arxiv.org/abs/2601.02780},\n  eprint = {2601.02780},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323630312e3032373830,\n  title = {{MiMo-V2-Flash Technical Report}},\n  author = {{Xiaomi LLM-Core Team} and Xiao, Bangjun and Xia, Bingquan and Yang, Bo and Gao, Bofei and Shen, Bowen and Zhang, Chen and He, Chenhong and Lou, Chiheng and Luo, Fuli and Wang, Gang and Xie, Gang and Zhang, Hailin and Lv, Hanglong and Li, Hanyu and Chen, Heyu and Xu, Hongshen and Zhang, Houbin and Liu, Huaqiu and Duo, Jiangshan and Wei, Jianyu and Xiao, Jiebao and Dong, Jinhao and Shi, Jun and Hu, Junhao and Bao, Kainan and Zhou, Kang and Li, Lei and Zhao, Liang and Zhang, Linghao and Li, Peidian and Chen, Qianli and Liu, Shaohui and Yu, Shihua and Cao, Shijie and Chen, Shimao and Yu, Shouqiu and Liu, Shuo and Zhou, Tianling and Su, Weijiang and Wang, Weikun and Ma, Wenhan and Deng, Xiangwei and Mao, Bohan and Ye, Bowen and Cai, Can and Wang, Chenghua and Zhu, Chengxuan and Ma, Chong and Chen, Chun and Li, Chunan and Zhu, Dawei and Xiao, Deshan and Zhang, Dong and Zhang, Duo and Liu, Fangyue and Yang, Feiyu and Shi, Fengyuan and Wang, Guoan and Tian, Hao and Wu, Hao and Qu, Heng and Yi, Hongfei and An, Hongxu and Guan, Hongyi and Zhang, Xing and Song, Yifan and Yan, Yihan and Zhao, Yihao and Lai, Yingchun and Gao, Yizhao and Cheng, Yu and Tian, Yuanyuan and Wang, Yudong and Tang, Zhen and Tang, Zhengju and Wen, Zhengtao and Song, Zhichao and Zheng, Zhixian and Jiang, Zihan and Wen, Jian and Sun, Jiarui and Li, Jiawei and Xue, Jinlong and Xia, Jun and Fang, Kai and Zhu, Menghang and Chen, Nuo and Tu, Qian and Zhang, Qihao and Wang, Qiying and Li, Rang and Ma, Rui and Zhang, Shaolei and Wang, Shengfan and Li, Shicheng and Gu, Shuhao and Ren, Shuhuai and Deng, Sirui and Guo, Tao and Lu, Tianyang and Zhuang, Weiji and Zhang, Weikang and Xiong, Weimin and Huang, Wenshan and Yang, Wenyu and Zhang, Xin and Yong, Xing and Wang, Xu and Xie, Xueyang and Jiang, Yilin and Yang, Yixin and He, Yongzhe and Tu, Yu and Dong, Yuanliang and Liu, Yuchen and Ma, Yue and Yu, Yue and Xiang, Yuxing and Huang, Zhaojun and Lin, Zhenru and Xu, Zhipeng and Chen, Zhiyang and Deng, Zhonghua and Zhang, Zihan and Yue, Zihao},\n  year = {2026},\n  url = {https://arxiv.org/abs/2601.02780},\n  eprint = {2601.02780},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2601.07155",
@@ -1833,7 +1833,7 @@
       "source_version": "[Submitted on 26 Jan 2026 ( v1 ), last revised 20 Mar 2026 (this version, v3)]",
       "code_status": "linked",
       "arxiv_id": "2601.18734",
-      "latest_version": "2601.18734v3",
+      "latest_version": "2601.18734v4",
       "year_month": "2026-01",
       "bibtex": "@misc{opd_323630312e3138373334,\n  title = {{Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models}},\n  author = {Zhao, Siyan and Xie, Zhihui and Liu, Mengchen and Huang, Jing and Pang, Guan and Chen, Feiyu and Grover, Aditya},\n  year = {2026},\n  url = {https://arxiv.org/abs/2601.18734},\n  eprint = {2601.18734},\n  archivePrefix = {arXiv}\n}"
     },
@@ -2091,7 +2091,7 @@
     },
     {
       "paper_id": "2602.12674",
-      "title": "$X$-KD: General Experiential Knowledge Distillation for Large Language Models",
+      "title": "𝒳-KD: General Experiential Knowledge Distillation for Large Language Models",
       "authors": [
         "Cai, Yuang",
         "Yuan, Yuyu"
@@ -2109,7 +2109,7 @@
       "arxiv_id": "2602.12674",
       "latest_version": "2602.12674v1",
       "year_month": "2026-02",
-      "bibtex": "@misc{opd_323630322e3132363734,\n  title = {{\\$X\\$-KD: General Experiential Knowledge Distillation for Large Language Models}},\n  author = {Cai, Yuang and Yuan, Yuyu},\n  year = {2026},\n  url = {https://arxiv.org/abs/2602.12674},\n  eprint = {2602.12674},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323630322e3132363734,\n  title = {{$\\mathcal{X}$-KD: General Experiential Knowledge Distillation for Large Language Models}},\n  author = {Cai, Yuang and Yuan, Yuyu},\n  year = {2026},\n  url = {https://arxiv.org/abs/2602.12674},\n  eprint = {2602.12674},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2602.15260",
@@ -2291,7 +2291,7 @@
       "source_version": "[Submitted on 11 Mar 2026]",
       "code_status": "No repository listed",
       "arxiv_id": "2603.11137",
-      "latest_version": "2603.11137v1",
+      "latest_version": "2603.11137v2",
       "year_month": "2026-03",
       "bibtex": "@misc{opd_323630332e3131313337,\n  title = {{Scaling Reasoning Efficiently via Relaxed On-Policy Distillation}},\n  author = {Ko, Jongwoo and Abdali, Sara and Kim, Young Jin and Chen, Tianyi and Cameron, Pashmina},\n  year = {2026},\n  url = {https://arxiv.org/abs/2603.11137},\n  eprint = {2603.11137},\n  archivePrefix = {arXiv}\n}"
     },
@@ -2708,7 +2708,7 @@
       "arxiv_id": "2604.14054",
       "latest_version": "2604.14054v2",
       "year_month": "2026-04",
-      "bibtex": "@misc{opd_323630342e3134303534,\n  title = {{π-Play: Multi-Agent Self-Play via Privileged Self-Distillation without External Data}},\n  author = {Zhang, Yaocheng and Zhu, Yuanheng and Chong, Wenyue and Tu, Songjun and Zhang, Qichao and Chai, Jiajun and Wang, Xiaohan and Lin, Wei and Yin, Guojun and Zhao, Dongbin},\n  year = {2026},\n  url = {https://arxiv.org/abs/2604.14054},\n  eprint = {2604.14054},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323630342e3134303534,\n  title = {{$\\pi$-Play: Multi-Agent Self-Play via Privileged Self-Distillation without External Data}},\n  author = {Zhang, Yaocheng and Zhu, Yuanheng and Chong, Wenyue and Tu, Songjun and Zhang, Qichao and Chai, Jiajun and Wang, Xiaohan and Lin, Wei and Yin, Guojun and Zhao, Dongbin},\n  year = {2026},\n  url = {https://arxiv.org/abs/2604.14054},\n  eprint = {2604.14054},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2604.14084",
@@ -3180,7 +3180,7 @@
       "arxiv_id": "2606.19348",
       "latest_version": "2606.19348v1",
       "year_month": "2026-04",
-      "bibtex": "@misc{opd_646565707365656b7634,\n  title = {{DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence}},\n  author = {DeepSeek-AI and Xu, Anyi and Lin, Bangcai and Xue, Bing and Wang, Bingxuan and Xu, Bingzheng and Wu, Bochao and Zhang, Bowei and Lin, Chaofan and Dong, Chen and Ling, Chenchen and Lu, Chengda and Zhao, Chenggang and Deng, Chengqi and Hou, Chengyu and Xu, Chenhao and Shao, Chenze and Ruan, Chong and Sun, Conner and Dai, Damai and Guo, Daya and Yang, Dejian and Chen, Deli and Li, Donghao and Ji, Dongjie and Li, Erhang and Wei, Fang and Lin, Fangyun and Yuan, Fangzhou and Xia, Feiyu and Dai, Fucong and Hao, Guangbo and Chen, Guanting and Cao, Guoai and Meng, Guolai and Li, Guowei and Yu, Han and Zhang, Han and Xu, Hanwei and Li, Hao and Liang, Haofen and Zhang, Haoling and Luo, Haoming and Wei, Haoran and Yuan, Haotian and Zhang, Haowei and Luo, Haowen and Chen, Haoyu and Ji, Haozhe and Zhang, Hengqing and Ding, Honghui and Tang, Hongxuan and Cao, Huanqi and Gao, Huazuo and Qu, Hui and Zeng, Hui and Yang, J and Zhu, JQ and Luo, Jia and Song, Jia and Yu, Jia and Huang, Jialiang and Cai, Jialu and Liang, Jian and Zhou, Jiangting and Ye, Jiasheng and Li, Jiashi and Xu, Jiaxin and Hu, Jiewen and Yang, Jieyu and Chen, Jin and Yan, Jin and Chen, Jingchang and Zhou, Jingli and Xiang, Jingting and Yuan, Jingyang and Cheng, Jingyuan and Zhou, Jingzi and Zhu, Jinhua and Yu, Jiping and Sun, Joseph and Ran, Jun and Jiang, Junguang and Qiu, Junjie and Li, Junlong and Zheng, Junmin and Song, Junxiao and Dong, Kai and Gao, Kaige and Guan, Kang and Zhou, Kexing and Huang, Kezhao and Yu, Kuai and Wang, Lean and Zhang, Lecong and Wang, Lei and Xia, Leyi and Zhang, Li and Zhao, Liang and Guo, Lihua and Luo, Lingxiao and Ma, Linwang and Zhu, Linyan and Wang, Litong and Cai, Liyu and Zhang, Liyue and Chen, Longhao and Di, MS and Xu, MY and Mei, Max and Wang, Miaojun and Zhang, Mingchuan and Zhang, Minghua and Tang, Minghui and Li, Mingming and Zhou, Mingxu and Han, Minmin and Wang, Ning and Huang, Panpan and Wang, Panpan and Cong, Peixin and Wang, Peiyi and Zhang, Peng and Wang, Qiancheng and Zhu, Qihao and Li, Qingyang and Chen, Qinyu and Du, Qiushi and Jiang, Qiwei and Tian, Rui and Xu, Ruifan and Lu, Ruijie and Xu, Ruiling and Ge, Ruiqi and Zhang, Ruisong and Pan, Ruizhe and Wang, Runji and Chen, Runqian and Yin, Runqiu and Xu, Runxin and Shen, Ruomeng and Zhang, Ruoyu and Chen, Ruyi and Liu, SH and Lu, Shanghao and Sun, Shangmian and Zhou, Shangyan and Chen, Shanhuang and Cai, Shaofei and Nie, Shaoheng and Wu, Shaoqing and Chen, Shaoyuan and Hu, Shengding and Liu, Shengyu and Hu, Shiqiang and Ma, Shirong and Wang, Shiyu and Yu, Shuiping and Zhou, Shunfeng and Pan, Shuting and Yu, Shuying and Zhou, Songyang and Ni, Tao and Yun, Tao and Jin, Tian and Pei, Tian and Ye, Tian and Lin, Tianle and Ji, Tianran and Cui, Tianyi and Yue, Tianyuan and Yu, Tingting and Wang, Tun and Zhang, W and Xiao, WL and Zeng, Wangding and An, Wei and Zhao, Weilin and Liu, Wen and Liang, Wenfeng and Pang, Wenjie and Luo, Wenjing and Yao, Wenjing and Gao, Wenjun and Yang, Wenkai and Huang, Wenlve and Hou, Wenqing and Zhang, Wentao and Ma, Wenting and Gao, Xi and He, Xiang and Wang, Xiangwen and Wang, Xianzu and Bi, Xiao and Liu, Xiaodong and Wang, Xiaohan and Chen, Xiaokang and Zhang, Xiaokang and Nie, Xiaotao and Sun, Xiaowen and Wang, Xiaoxiang and Cheng, Xin and Liu, Xin and Xie, Xin and Liu, Xingchao and Liu, Xingchen and Yu, Xingkai and Li, Xingyou and Yang, Xinyu and Zhang, Xinyu and Chen, Xu and Wang, Xuanyu and Su, Xuecheng and Chen, Xueyin and Lin, Xuheng and Fu, Xuwei and Yan, YC and Wang, YQ and Ma, YW and Luo, Yanfeng and Zhang, Yang and Xu, Yanhong and Ma, Yanru and Huang, Yanwen and Li, Yao and Li, Yao and Xu, Yao and Zhao, Yao and Sun, Yaofeng and Wang, Yaohui and Qian, Yi and Shao, Yi and Yu, Yi and Zhang, Yichao and Ding, Yifan and Shi, Yifan and Wu, Yijia and Xiong, Yiliang and Ma, Yiling and He, Ying and Tang, Ying and Zhou, Ying and Luo, Yingjia and Zhong, Yinmin and Piao, Yishi and Wang, Yisong and Zhang, Yixiang and Chen, Yixiao and Tan, Yixuan and Wei, Yixuan and Ma, Yiyang and Liu, Yiyuan and Yang, Yonglun and Guo, Yongqiang and Wu, Yongtong and Wu, Yu and Li, YuKun and Cheng, Yuan and Ou, Yuan and Xu, Yuanfan and Li, Yuanhao and Wang, Yuduan and Yang, Yuehan and Xu, Yuer and Wu, Yuhan and Meng, Yuhao and Zou, Yuheng and Zha, Yukun and Xiong, Yunfan and Chen, Yupeng and Lin, Yuping and Cao, Yuqian and Wang, Yuqian and Zhang, Yushun and Yan, Yuting and Lin, Yutong and Gu, Yuxian and Luo, Yuxiang and You, Yuxiang and Liu, Yuxuan and Zhou, Yuxuan and Zhou, Yuyang and Huang, Yuzhen and Wu, ZF and Wang, Zehao and Zhao, Zehua and Ren, Zehui and Zhang, Zekai and Sha, Zhangli and Fu, Zhe and Ju, Zhe and Xu, Zhean and Xie, Zhenda and Zhang, Zhengyan and Gao, Zheren and Hao, Zhewen and Gou, Zhibin and Ma, Zhicheng and Yan, Zhigang and Shao, Zhihong and Huang, Zhixian and Chen, Zhixuan and Wu, Zhiyu and Ren, Zhizhou and Wu, Zhongyu and Li, Zhuoshu and Zhang, Zhuping and Xu, Zian and Wang, Zihao and Qu, Zihua and Gu, Zihui and Zhu, Zijia and Li, Zilin and Zhang, Zipeng and Xie, Ziwei and Gao, Ziyi and Wan, Ziyi and Pan, Zizheng and Yao, Zongqing},\n  year = {2026},\n  url = {https://arxiv.org/abs/2606.19348},\n  eprint = {2606.19348},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_646565707365656b7634,\n  title = {{DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence}},\n  author = {{DeepSeek-AI} and Xu, Anyi and Lin, Bangcai and Xue, Bing and Wang, Bingxuan and Xu, Bingzheng and Wu, Bochao and Zhang, Bowei and Lin, Chaofan and Dong, Chen and Ling, Chenchen and Lu, Chengda and Zhao, Chenggang and Deng, Chengqi and Hou, Chengyu and Xu, Chenhao and Shao, Chenze and Ruan, Chong and Sun, Conner and Dai, Damai and Guo, Daya and Yang, Dejian and Chen, Deli and Li, Donghao and Ji, Dongjie and Li, Erhang and Wei, Fang and Lin, Fangyun and Yuan, Fangzhou and Xia, Feiyu and Dai, Fucong and Hao, Guangbo and Chen, Guanting and Cao, Guoai and Meng, Guolai and Li, Guowei and Yu, Han and Zhang, Han and Xu, Hanwei and Li, Hao and Liang, Haofen and Zhang, Haoling and Luo, Haoming and Wei, Haoran and Yuan, Haotian and Zhang, Haowei and Luo, Haowen and Chen, Haoyu and Ji, Haozhe and Zhang, Hengqing and Ding, Honghui and Tang, Hongxuan and Cao, Huanqi and Gao, Huazuo and Qu, Hui and Zeng, Hui and Yang, J and Zhu, JQ and Luo, Jia and Song, Jia and Yu, Jia and Huang, Jialiang and Cai, Jialu and Liang, Jian and Zhou, Jiangting and Ye, Jiasheng and Li, Jiashi and Xu, Jiaxin and Hu, Jiewen and Yang, Jieyu and Chen, Jin and Yan, Jin and Chen, Jingchang and Zhou, Jingli and Xiang, Jingting and Yuan, Jingyang and Cheng, Jingyuan and Zhou, Jingzi and Zhu, Jinhua and Yu, Jiping and Sun, Joseph and Ran, Jun and Jiang, Junguang and Qiu, Junjie and Li, Junlong and Zheng, Junmin and Song, Junxiao and Dong, Kai and Gao, Kaige and Guan, Kang and Zhou, Kexing and Huang, Kezhao and Yu, Kuai and Wang, Lean and Zhang, Lecong and Wang, Lei and Xia, Leyi and Zhang, Li and Zhao, Liang and Guo, Lihua and Luo, Lingxiao and Ma, Linwang and Zhu, Linyan and Wang, Litong and Cai, Liyu and Zhang, Liyue and Chen, Longhao and Di, MS and Xu, MY and Mei, Max and Wang, Miaojun and Zhang, Mingchuan and Zhang, Minghua and Tang, Minghui and Li, Mingming and Zhou, Mingxu and Han, Minmin and Wang, Ning and Huang, Panpan and Wang, Panpan and Cong, Peixin and Wang, Peiyi and Zhang, Peng and Wang, Qiancheng and Zhu, Qihao and Li, Qingyang and Chen, Qinyu and Du, Qiushi and Jiang, Qiwei and Tian, Rui and Xu, Ruifan and Lu, Ruijie and Xu, Ruiling and Ge, Ruiqi and Zhang, Ruisong and Pan, Ruizhe and Wang, Runji and Chen, Runqian and Yin, Runqiu and Xu, Runxin and Shen, Ruomeng and Zhang, Ruoyu and Chen, Ruyi and Liu, SH and Lu, Shanghao and Sun, Shangmian and Zhou, Shangyan and Chen, Shanhuang and Cai, Shaofei and Nie, Shaoheng and Wu, Shaoqing and Chen, Shaoyuan and Hu, Shengding and Liu, Shengyu and Hu, Shiqiang and Ma, Shirong and Wang, Shiyu and Yu, Shuiping and Zhou, Shunfeng and Pan, Shuting and Yu, Shuying and Zhou, Songyang and Ni, Tao and Yun, Tao and Jin, Tian and Pei, Tian and Ye, Tian and Lin, Tianle and Ji, Tianran and Cui, Tianyi and Yue, Tianyuan and Yu, Tingting and Wang, Tun and Zhang, W and Xiao, WL and Zeng, Wangding and An, Wei and Zhao, Weilin and Liu, Wen and Liang, Wenfeng and Pang, Wenjie and Luo, Wenjing and Yao, Wenjing and Gao, Wenjun and Yang, Wenkai and Huang, Wenlve and Hou, Wenqing and Zhang, Wentao and Ma, Wenting and Gao, Xi and He, Xiang and Wang, Xiangwen and Wang, Xianzu and Bi, Xiao and Liu, Xiaodong and Wang, Xiaohan and Chen, Xiaokang and Zhang, Xiaokang and Nie, Xiaotao and Sun, Xiaowen and Wang, Xiaoxiang and Cheng, Xin and Liu, Xin and Xie, Xin and Liu, Xingchao and Liu, Xingchen and Yu, Xingkai and Li, Xingyou and Yang, Xinyu and Zhang, Xinyu and Chen, Xu and Wang, Xuanyu and Su, Xuecheng and Chen, Xueyin and Lin, Xuheng and Fu, Xuwei and Yan, YC and Wang, YQ and Ma, YW and Luo, Yanfeng and Zhang, Yang and Xu, Yanhong and Ma, Yanru and Huang, Yanwen and Li, Yao and Li, Yao and Xu, Yao and Zhao, Yao and Sun, Yaofeng and Wang, Yaohui and Qian, Yi and Shao, Yi and Yu, Yi and Zhang, Yichao and Ding, Yifan and Shi, Yifan and Wu, Yijia and Xiong, Yiliang and Ma, Yiling and He, Ying and Tang, Ying and Zhou, Ying and Luo, Yingjia and Zhong, Yinmin and Piao, Yishi and Wang, Yisong and Zhang, Yixiang and Chen, Yixiao and Tan, Yixuan and Wei, Yixuan and Ma, Yiyang and Liu, Yiyuan and Yang, Yonglun and Guo, Yongqiang and Wu, Yongtong and Wu, Yu and Li, YuKun and Cheng, Yuan and Ou, Yuan and Xu, Yuanfan and Li, Yuanhao and Wang, Yuduan and Yang, Yuehan and Xu, Yuer and Wu, Yuhan and Meng, Yuhao and Zou, Yuheng and Zha, Yukun and Xiong, Yunfan and Chen, Yupeng and Lin, Yuping and Cao, Yuqian and Wang, Yuqian and Zhang, Yushun and Yan, Yuting and Lin, Yutong and Gu, Yuxian and Luo, Yuxiang and You, Yuxiang and Liu, Yuxuan and Zhou, Yuxuan and Zhou, Yuyang and Huang, Yuzhen and Wu, ZF and Wang, Zehao and Zhao, Zehua and Ren, Zehui and Zhang, Zekai and Sha, Zhangli and Fu, Zhe and Ju, Zhe and Xu, Zhean and Xie, Zhenda and Zhang, Zhengyan and Gao, Zheren and Hao, Zhewen and Gou, Zhibin and Ma, Zhicheng and Yan, Zhigang and Shao, Zhihong and Huang, Zhixian and Chen, Zhixuan and Wu, Zhiyu and Ren, Zhizhou and Wu, Zhongyu and Li, Zhuoshu and Zhang, Zhuping and Xu, Zian and Wang, Zihao and Qu, Zihua and Gu, Zihui and Zhu, Zijia and Li, Zilin and Zhang, Zipeng and Xie, Ziwei and Gao, Ziyi and Wan, Ziyi and Pan, Zizheng and Yao, Zongqing},\n  year = {2026},\n  url = {https://arxiv.org/abs/2606.19348},\n  eprint = {2606.19348},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2604.24005",
@@ -3220,7 +3220,7 @@
       "submitted": "2026-04-29",
       "paper_url": "https://arxiv.org/abs/2604.26573",
       "description": "PAINT studies how much reference-solution context a fixed self-teacher should receive when supervising student rollouts. Its masking-only comparisons vary overlap-dependent disclosure and block placement with target interpolation disabled, favoring moderate suffix masking in the tested Qwen3-1.7B setup.",
-      "objective": "Clipped forward-KL self-distillation under partial reference-solution context; the retained comparison concerns masking-only variants. The full method additionally proposes sparse energy interpolation.",
+      "objective": "Clipped forward-KL self-distillation under partial reference-solution context in the masking-only variants; the full method additionally proposes sparse energy interpolation.",
       "mechanism": "direct_opd",
       "home": "5",
       "code_urls": [],
@@ -3291,7 +3291,7 @@
       "source_version": "[Submitted on 30 Apr 2026 ( v1 ), last revised 29 Jun 2026 (this version, v3)]",
       "code_status": "linked",
       "arxiv_id": "2604.28123",
-      "latest_version": "2604.28123v3",
+      "latest_version": "2604.28123v4",
       "year_month": "2026-04",
       "bibtex": "@misc{opd_323630342e3238313233,\n  title = {{Beyond SFT-to-RL: Pre-alignment via Black-Box On-Policy Distillation for Multimodal RL}},\n  author = {Wang, Sudong and Huang, Weiquan and Yu, Xiaomin and Yang, Zuhao and Lin, Hehai and Wu, Keming and Xiao, Chaojun and Chen, Chen and Wang, Wenxuan and Zhu, Beier and Zhang, Yunjian and Qin, Chengwei},\n  year = {2026},\n  url = {https://arxiv.org/abs/2604.28123},\n  eprint = {2604.28123},\n  archivePrefix = {arXiv}\n}"
     },
@@ -3399,7 +3399,7 @@
       "source_version": "[Submitted on 3 May 2026 ( v1 ), last revised 7 May 2026 (this version, v2)]",
       "code_status": "No repository listed",
       "arxiv_id": "2605.02971",
-      "latest_version": "2605.02971v2",
+      "latest_version": "2605.02971v3",
       "year_month": "2026-05",
       "bibtex": "@misc{opd_323630352e3032393731,\n  title = {{Multilingual Safety Alignment via Self-Distillation}},\n  author = {Qin, Ruiyang and Wang, Qingzhuo and Liu, Dongrui and Li, Qiang and Wei, Zhihua and Shen, Wen},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.02971},\n  eprint = {2605.02971},\n  archivePrefix = {arXiv}\n}"
     },
@@ -3486,7 +3486,7 @@
       "paper_url": "https://arxiv.org/abs/2605.05940",
       "description": "Near-Policy Distillation periodically collects student responses, filters them by teacher–student difficulty discrepancy, and packs retained sequences for teacher scoring and supervised learner updates. Because generation and optimization are decoupled, sampled states can lag behind the current student rather than remain strictly on-policy.",
       "objective": "Minimize a weighted combination of cross-entropy on retained student responses and teacher-to-student KL over the teacher’s top-k token support.",
-      "mechanism": "direct_opd",
+      "mechanism": "hybrid_opd",
       "home": "6",
       "code_urls": [],
       "source_version": "[Submitted on 7 May 2026]",
@@ -3558,6 +3558,7 @@
         "Luo, Yinyi",
         "Liu, Haoxin",
         "Prakash, B. Aditya",
+        "Zhang, Chao",
         "Hester, Josiah",
         "Wang, Jindong",
         "Kumar, Srijan"
@@ -3565,19 +3566,19 @@
       "year": 2026,
       "submitted": "2026-05-07",
       "paper_url": "https://arxiv.org/abs/2605.06597",
-      "description": "UniSD compares self-distillation variants using EMA targets, contrastive supervision, representation matching, and divergence clipping. Task-dependent results inform comparison of these components; they do not establish a benefit from the sequence-agreement scalar that cancels under the stated normalization.",
-      "objective": "Context-conditioned distribution matching on student rollouts, with variant-specific auxiliary losses; cited comparisons exclude the disputed sequence-agreement contribution.",
+      "description": "UniSD compares self-distillation variants using EMA targets, contrastive supervision, representation matching, and divergence clipping. Its sequence-agreement weight is constant within each sequence and cancels from the normalized loss when the normalization floor is inactive; below that floor, it still scales the loss.",
+      "objective": "Context-conditioned distribution matching on student rollouts, with variant-specific auxiliary losses and a normalization floor that determines whether sequence-level weighting changes the loss.",
       "mechanism": "analysis",
       "home": "5",
       "code_urls": [
         "https://github.com/Ahren09/UniSD"
       ],
-      "source_version": "[Submitted on 7 May 2026 ( v1 ), last revised 21 May 2026 (this version, v2)]",
+      "source_version": "2605.06597v3",
       "code_status": "linked",
       "arxiv_id": "2605.06597",
-      "latest_version": "2605.06597v2",
+      "latest_version": "2605.06597v3",
       "year_month": "2026-05",
-      "bibtex": "@misc{opd_323630352e3036353937,\n  title = {{UniSD: Towards a Unified Self-Distillation Framework for Large Language Models}},\n  author = {Jin, Yiqiao and Wang, Yiyang and Fu, Lucheng and Xiao, Yijia and Luo, Yinyi and Liu, Haoxin and Prakash, B. Aditya and Hester, Josiah and Wang, Jindong and Kumar, Srijan},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.06597},\n  eprint = {2605.06597},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323630352e3036353937,\n  title = {{UniSD: Towards a Unified Self-Distillation Framework for Large Language Models}},\n  author = {Jin, Yiqiao and Wang, Yiyang and Fu, Lucheng and Xiao, Yijia and Luo, Yinyi and Liu, Haoxin and Prakash, B. Aditya and Zhang, Chao and Hester, Josiah and Wang, Jindong and Kumar, Srijan},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.06597},\n  eprint = {2605.06597},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2605.07177",
@@ -3608,7 +3609,7 @@
     },
     {
       "paper_id": "2605.07505",
-      "title": "LiteGUI: Lightweight GUI Agents via Multi-Solution Guided Distillation and Dual-Level Reinforcement Learning",
+      "title": "LiteGUI: Lightweight GUI Agents via Multi-solution Guided Distillation and Offline Dual-level Policy Optimization",
       "authors": [
         "Wu, Yubin",
         "Cai, Zicheng",
@@ -3621,17 +3622,17 @@
       "year": 2026,
       "submitted": "2026-05-08",
       "paper_url": "https://arxiv.org/abs/2605.07505",
-      "description": "LiteGUI distills on student-generated GUI outputs while giving the teacher a matched, human-verified valid action unavailable to the student, then applies dual-level reinforcement learning for planning and execution. Guidance and action rewards depend on a finite annotated set that can miss valid actions.",
-      "objective": "Reverse-KL distillation from a teacher conditioned on valid-action guidance, followed by group-relative policy optimization with model-evaluated subtask-planning and multi-solution action-matching rewards.",
+      "description": "LiteGUI generates student completions at logged GUI states and conditions the teacher on a matched, human-verified valid action. Reverse-KL distillation is followed by offline policy optimization with planning and action-matching rewards; sampled outputs are not executed during training. The finite annotation set can miss valid actions.",
+      "objective": "Full-vocabulary reverse-KL matching on student-generated prefixes at logged GUI states, followed by separate offline group-relative optimization with planning and multi-solution action rewards.",
       "mechanism": "direct_opd",
       "home": "9",
       "code_urls": [],
-      "source_version": "[Submitted on 8 May 2026]",
+      "source_version": "2605.07505v3",
       "code_status": "No repository listed",
       "arxiv_id": "2605.07505",
-      "latest_version": "2605.07505v2",
+      "latest_version": "2605.07505v3",
       "year_month": "2026-05",
-      "bibtex": "@misc{opd_323630352e3037353035,\n  title = {{LiteGUI: Lightweight GUI Agents via Multi-Solution Guided Distillation and Dual-Level Reinforcement Learning}},\n  author = {Wu, Yubin and Cai, Zicheng and Ning, Liping and Wang, Hua and Chen, Zhi and Tang, Yaohua and Chen, Hao},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.07505},\n  eprint = {2605.07505},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323630352e3037353035,\n  title = {{LiteGUI: Lightweight GUI Agents via Multi-solution Guided Distillation and Offline Dual-level Policy Optimization}},\n  author = {Wu, Yubin and Cai, Zicheng and Ning, Liping and Wang, Hua and Chen, Zhi and Tang, Yaohua and Chen, Hao},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.07505},\n  eprint = {2605.07505},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2605.07711",
@@ -3660,7 +3661,7 @@
       "source_version": "[Submitted on 8 May 2026 ( v1 ), last revised 21 May 2026 (this version, v2)]",
       "code_status": "linked",
       "arxiv_id": "2605.07711",
-      "latest_version": "2605.07711v2",
+      "latest_version": "2605.07711v4",
       "year_month": "2026-05",
       "bibtex": "@misc{opd_323630352e3037373131,\n  title = {{SimCT: Recovering Lost Supervision for Cross-Tokenizer On-Policy Distillation}},\n  author = {Sun, Jie and Zheng, Mao and Song, Mingyang and Zhong, Qiyong and Cheng, Yilin and Feng, Bichuan and Liu, Pengfei and Fang, Junfeng and Wang, Xiang},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.07711},\n  eprint = {2605.07711},\n  archivePrefix = {arXiv}\n}"
     },
@@ -3745,13 +3746,13 @@
       "source_version": "[Submitted on 8 May 2026]",
       "code_status": "linked",
       "arxiv_id": "2605.07865",
-      "latest_version": "2605.07865v1",
+      "latest_version": "2605.07865v2",
       "year_month": "2026-05",
       "bibtex": "@misc{opd_323630352e3037383635,\n  title = {{KL for a KL: On-Policy Distillation with Control Variate Baseline}},\n  author = {Oh, Minjae and Song, Sangjun and Choi, Gyubin and Choi, Yunho and Jo, Yohan},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.07865},\n  eprint = {2605.07865},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2605.08737",
-      "title": "The Extrapolation Cliff in On-Policy Distillation of Near-Deterministic Structured Outputs",
+      "title": "ErrOPD: When Does On-Policy Distillation Transfer Teacher Errors?",
       "authors": [
         "Li, Xin",
         "Jiang, Hao",
@@ -3762,17 +3763,17 @@
       "year": 2026,
       "submitted": "2026-05-09",
       "paper_url": "https://arxiv.org/abs/2605.08737",
-      "description": "This study varies reward extrapolation and training duration in OPD for near-deterministic structured outputs. It finds abrupt losses of parsing validity despite comparatively stable ranking among valid outputs, while the proposed closed-form clipping threshold is not established by the reported implementation.",
-      "objective": "Diagnose format validity under stronger OPD extrapolation",
+      "description": "ErrOPD studies whether teachers transmit rare structured-output errors, including early JSON closure, duplicate identifiers, and incorrect SQL. In matched student-rollout experiments, forward KL transfers these errors quickly, whereas reverse KL can delay transfer at short training budgets. Longer training and higher initial student error probability expose the limits of that delay.",
+      "objective": "Compare forward- and reverse-KL distillation on student rollouts, with decision-level gradient-magnitude interventions to study teacher-error transfer.",
       "mechanism": "analysis",
       "home": "8",
       "code_urls": [],
-      "source_version": "[Submitted on 9 May 2026]",
+      "source_version": "2605.08737v2",
       "code_status": "No repository listed",
       "arxiv_id": "2605.08737",
-      "latest_version": "2605.08737v1",
+      "latest_version": "2605.08737v2",
       "year_month": "2026-05",
-      "bibtex": "@misc{opd_323630352e3038373337,\n  title = {{The Extrapolation Cliff in On-Policy Distillation of Near-Deterministic Structured Outputs}},\n  author = {Li, Xin and Jiang, Hao and Wang, Annan and Zhang, Yichi and Yuen, Chau},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.08737},\n  eprint = {2605.08737},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323630352e3038373337,\n  title = {{ErrOPD: When Does On-Policy Distillation Transfer Teacher Errors?}},\n  author = {Li, Xin and Jiang, Hao and Wang, Annan and Zhang, Yichi and Yuen, Chau},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.08737},\n  eprint = {2605.08737},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2605.08741",
@@ -4138,7 +4139,7 @@
       "paper_url": "https://arxiv.org/abs/2605.12400",
       "description": "OGLS-SD contrasts teacher logits conditioned on successful and failed guidance pools to form targets for failed student prefixes. A fixed base teacher supplies the distributions; short successful rollouts add tail SFT. Local ablations test steering and tail regularization.",
       "objective": "Forward KL to a stop-gradient, outcome-steered teacher on the first 1,024 tokens of incorrect student rollouts, with auxiliary SFT on the final 128 tokens of short verified-successful rollouts.",
-      "mechanism": "direct_opd",
+      "mechanism": "hybrid_opd",
       "home": "5",
       "code_urls": [],
       "source_version": "[Submitted on 12 May 2026 ( v1 ), last revised 29 May 2026 (this version, v2)]",
@@ -4162,15 +4163,15 @@
       "year": 2026,
       "submitted": "2026-05-12",
       "paper_url": "https://arxiv.org/abs/2605.12483",
-      "description": "This verifiable-math study tests allocating scarce labeled examples first to teacher-side sparse-reward learning, then transferring behavior through a teacher-rollout forward-KL warm-up and student-rollout reverse-KL distillation, with optional later student reinforcement learning. The stages are sequential, not a joint RL–distillation update, and the allocation evidence is task-specific.",
+      "description": "This study compares post-training allocations in verifiable mathematics and code tasks. Sparse-reward learning first improves the teacher; teacher-rollout forward-KL warm-up and student-rollout reverse-KL distillation then transfer its behavior, with optional later student reinforcement learning. The evidence concerns this sequential allocation of sparse and dense feedback across the tested model families.",
       "objective": "Sequential teacher sparse-reward RL, teacher-trajectory forward-KL warm-up, student-trajectory reverse-KL distillation, and optional student sparse-reward RL.",
       "mechanism": "hybrid_opd",
       "home": "6",
       "code_urls": [],
-      "source_version": "[Submitted on 12 May 2026 ( v1 ), last revised 20 May 2026 (this version, v4)]",
+      "source_version": "2605.12483v5",
       "code_status": "No repository listed",
       "arxiv_id": "2605.12483",
-      "latest_version": "2605.12483v4",
+      "latest_version": "2605.12483v5",
       "year_month": "2026-05",
       "bibtex": "@misc{opd_323630352e3132343833,\n  title = {{Beyond GRPO and On-Policy Distillation: An Empirical Sparse-to-Dense Reward Principle for Language-Model Post-Training}},\n  author = {Xu, Yuanda and Sang, Hejian and Zhou, Zhengze and He, Ran and Wang, Zhipeng and Geramifard, Alborz},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.12483},\n  eprint = {2605.12483},\n  archivePrefix = {arXiv}\n}"
     },
@@ -4289,15 +4290,15 @@
       "year": 2026,
       "submitted": "2026-05-13",
       "paper_url": "https://arxiv.org/abs/2605.13230",
-      "description": "TGPO studies teacher-selected next-token supervision on student-generated prefixes alongside reward optimization. Reported comparisons favor annealed guidance, while a sign inconsistency in the printed combined objective limits the exact update interpretation.",
-      "objective": "Annealed teacher-token likelihood plus outcome-based policy optimization",
+      "description": "TGPO combines teacher-selected next-token likelihood on student-generated prefixes with GRPO under large teacher–student policy divergence. Annealing the guidance weight shifts training toward outcome rewards; the reported comparisons favor this schedule, while expanding the teacher target to top-k tokens does not consistently help.",
+      "objective": "Maximize the outcome-based GRPO objective minus an annealed teacher-token negative-log-likelihood loss on student-generated prefixes.",
       "mechanism": "hybrid_opd",
       "home": "4",
       "code_urls": [],
-      "source_version": "[Submitted on 13 May 2026 ( v1 ), last revised 28 May 2026 (this version, v2)]",
+      "source_version": "2605.13230v3",
       "code_status": "No repository listed",
       "arxiv_id": "2605.13230",
-      "latest_version": "2605.13230v2",
+      "latest_version": "2605.13230v3",
       "year_month": "2026-05",
       "bibtex": "@misc{opd_323630352e3133323330,\n  title = {{Teacher-Guided Policy Optimization for On-Policy Reasoning Distillation under Large Policy Divergence}},\n  author = {Liu, Xinyu and Jiao, Kechen and Xiao, Chunyang and Zhao, Runsong and Ruan, Junhao and Li, Bei and Liu, Jiahao and Wang, Qifan and Chen, Xin and Wang, Jingang and Wang, Chenglong and Xiao, Tong and Zhu, JingBo},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.13230},\n  eprint = {2605.13230},\n  archivePrefix = {arXiv}\n}"
     },
@@ -4322,7 +4323,7 @@
       "source_version": "[Submitted on 13 May 2026]",
       "code_status": "No repository listed",
       "arxiv_id": "2605.13501",
-      "latest_version": "2605.13501v1",
+      "latest_version": "2605.13501v2",
       "year_month": "2026-05",
       "bibtex": "@misc{opd_323630352e3133353031,\n  title = {{Reward-Weighted On-Policy Distillation with an Open Property-Equivalence Verifier for NL-to-SVA Generation}},\n  author = {Zou, Qingyun and Li, Yingze and Liu, Tianen and He, Bingsheng and Wong, Weng-Fai},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.13501},\n  eprint = {2605.13501},\n  archivePrefix = {arXiv}\n}"
     },
@@ -4530,15 +4531,15 @@
       "year": 2026,
       "submitted": "2026-05-18",
       "paper_url": "https://arxiv.org/abs/2605.17862",
-      "description": "f-OPD studies delayed student rollouts and teacher supervision, combining freshness weighting, anchoring, and refresh. Its coding-agent results report partial recovery of the synchronous baseline’s task success. These observations do not establish a precise stability or efficiency advantage.",
+      "description": "f-OPD combines freshness weighting, rollout anchoring, and refresh to address delayed student states and teacher feedback. In its reported coding-agent experiment, it reaches 1.46× synchronous throughput while retaining about 94% of synchronous task success, with no observed collapses across five runs; vanilla asynchronous training is faster but loses more task success and collapses in three runs.",
       "objective": "Analysis of asynchronous distillation with buffered student states, freshness-weighted supervision, rollout anchoring, and refresh.",
       "mechanism": "analysis",
       "home": "6",
       "code_urls": [],
-      "source_version": "[Submitted on 18 May 2026]",
+      "source_version": "2605.17862v2",
       "code_status": "No repository listed",
       "arxiv_id": "2605.17862",
-      "latest_version": "2605.17862v1",
+      "latest_version": "2605.17862v2",
       "year_month": "2026-05",
       "bibtex": "@misc{opd_323630352e3137383632,\n  title = {{f-OPD: Stabilizing Long-Horizon On-Policy Distillation with Freshness-Aware Control}},\n  author = {Chen, Xianwei and Zhang, Shimin and Wu, Jibin},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.17862},\n  eprint = {2605.17862},\n  archivePrefix = {arXiv}\n}"
     },
@@ -4653,7 +4654,7 @@
       "source_version": "[Submitted on 18 May 2026]",
       "code_status": "linked",
       "arxiv_id": "2605.20258",
-      "latest_version": "2605.20258v1",
+      "latest_version": "2605.20258v2",
       "year_month": "2026-05",
       "bibtex": "@misc{opd_323630352e3230323538,\n  title = {{It Takes Two: Complementary Self-Distillation for Contextual Integrity in LLMs}},\n  author = {Park, Sangwoo and Yeo, Woongyeong and Lee, Seanie and Choi, Yumin and Lee, Hyomin and Kim, Kangsan and Baek, Jinheon and Oh, Seong Joon and Hwang, Sung Ju},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.20258},\n  eprint = {2605.20258},\n  archivePrefix = {arXiv}\n}"
     },
@@ -4729,7 +4730,7 @@
         "Prasad, Archiki",
         "Khan, Zaid",
         "Das, Anirban",
-        "Zhang, Austin",
+        "Zhang, Shi-Xiong",
         "Sahu, Sambit",
         "Lee, Hyunji",
         "Stengel-Eskin, Elias",
@@ -4748,9 +4749,9 @@
       "source_version": "[Submitted on 20 May 2026]",
       "code_status": "linked",
       "arxiv_id": "2605.20643",
-      "latest_version": "2605.20643v1",
+      "latest_version": "2605.20643v2",
       "year_month": "2026-05",
-      "bibtex": "@misc{opd_323630352e3230363433,\n  title = {{AVSD: Adaptive-View Self-Distillation by Balancing Consensus and Teacher-Specific Privileged Signals}},\n  author = {Nguyen, Duy and Xiao, Hanqi and Prasad, Archiki and Khan, Zaid and Das, Anirban and Zhang, Austin and Sahu, Sambit and Lee, Hyunji and Stengel-Eskin, Elias and Bansal, Mohit},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.20643},\n  eprint = {2605.20643},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323630352e3230363433,\n  title = {{AVSD: Adaptive-View Self-Distillation by Balancing Consensus and Teacher-Specific Privileged Signals}},\n  author = {Nguyen, Duy and Xiao, Hanqi and Prasad, Archiki and Khan, Zaid and Das, Anirban and Zhang, Shi-Xiong and Sahu, Sambit and Lee, Hyunji and Stengel-Eskin, Elias and Bansal, Mohit},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.20643},\n  eprint = {2605.20643},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2605.21606",
@@ -5118,7 +5119,7 @@
       "source_version": "[Submitted on 28 May 2026]",
       "code_status": "No repository listed",
       "arxiv_id": "2605.30251",
-      "latest_version": "2605.30251v1",
+      "latest_version": "2605.30251v2",
       "year_month": "2026-05",
       "bibtex": "@misc{opd_323630352e3330323531,\n  title = {{Same Evidence, Different Answers: Canonical-Context On-Policy Distillation for Multi-Turn Language Models}},\n  author = {Lin, Zizhuo and Liu, Quanling and Quan, Jinsheng and Zhang, Chao and Zhu, Yifan and Shi, Xing and Xu, Jingtao and Li, Zhihui and Luo, Yawei},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.30251},\n  eprint = {2605.30251},\n  archivePrefix = {arXiv}\n}"
     },
@@ -5813,17 +5814,17 @@
       "year": 2026,
       "submitted": "2026-06-07",
       "paper_url": "https://arxiv.org/abs/2606.08432",
-      "description": "TRD reports low teacher–student KL even on incorrect student trajectories and compares these diagnostics with teacher-refined prefixes. Its proposed training method uses teacher-rewritten offline trajectories, so the retained contribution is the diagnostic comparison rather than a new core OPD algorithm.",
-      "objective": "Diagnostic comparison of KL on student and teacher-rewritten prefixes",
+      "description": "TRD studies cases where incorrect student trajectories still have low teacher–student KL. Its training procedure asks the teacher to rewrite student rollouts, then matches teacher distributions on the refined prefixes. The supervision therefore follows rewritten trajectories, which distinguishes it from matching on the original student states.",
+      "objective": "Forward-KL matching on teacher-refined prefixes, alongside diagnostics comparing divergence on original student and refined trajectories.",
       "mechanism": "analysis",
       "home": "8",
       "code_urls": [
         "https://github.com/louieworth/trd"
       ],
-      "source_version": "[Submitted on 7 Jun 2026]",
+      "source_version": "2606.08432v2",
       "code_status": "linked",
       "arxiv_id": "2606.08432",
-      "latest_version": "2606.08432v1",
+      "latest_version": "2606.08432v2",
       "year_month": "2026-06",
       "bibtex": "@misc{opd_323630362e3038343332,\n  title = {{Trajectory-Refined Distillation}},\n  author = {Jiang, Li and Xu, Haoran and Ding, Yichuan and Zhang, Amy},\n  year = {2026},\n  url = {https://arxiv.org/abs/2606.08432},\n  eprint = {2606.08432},\n  archivePrefix = {arXiv}\n}"
     },
@@ -5937,7 +5938,7 @@
     },
     {
       "paper_id": "2606.11559",
-      "title": "HERO: Hindsight-Enhanced Reflection from Environment Observations for Agentic Self-Distillation",
+      "title": "Multi-Turn Agent Self-Distillation with Compressed Hindsight",
       "authors": [
         "Liu, Haoran",
         "Zhang, Yuwei",
@@ -5948,17 +5949,17 @@
       "year": 2026,
       "submitted": "2026-06-10",
       "paper_url": "https://arxiv.org/abs/2606.11559",
-      "description": "HERO compresses completed student interactions into turn-specific hindsight hints. An EMA self-teacher uses the original decision history, next observation, terminal outcome, and parsed hint to supervise the original action tokens. Its prompt ablation favors reflection-conditioned supervision over raw observations in the tested setting.",
+      "description": "HINT compresses completed student interactions into turn-specific hindsight hints. An EMA self-teacher receives the original decision history, immediate next observation, terminal outcome, and parsed hint, without raw future actions. Jensen–Shannon supervision updates the original student action tokens on turns with nonempty hints; the hints supply context rather than target tokens.",
       "objective": "Token-level Jensen–Shannon self-distillation on assistant turns with parsed nonempty hints, using student top-100 probabilities plus a tail bucket and an EMA teacher.",
       "mechanism": "direct_opd",
       "home": "7",
       "code_urls": [],
-      "source_version": "[Submitted on 10 Jun 2026]",
+      "source_version": "2606.11559v2",
       "code_status": "No repository listed",
       "arxiv_id": "2606.11559",
-      "latest_version": "2606.11559v1",
+      "latest_version": "2606.11559v2",
       "year_month": "2026-06",
-      "bibtex": "@misc{opd_323630362e3131353539,\n  title = {{HERO: Hindsight-Enhanced Reflection from Environment Observations for Agentic Self-Distillation}},\n  author = {Liu, Haoran and Zhang, Yuwei and Li, Xiyao and Lyu, Bohan and Shang, Jingbo},\n  year = {2026},\n  url = {https://arxiv.org/abs/2606.11559},\n  eprint = {2606.11559},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323630362e3131353539,\n  title = {{Multi-Turn Agent Self-Distillation with Compressed Hindsight}},\n  author = {Liu, Haoran and Zhang, Yuwei and Li, Xiyao and Lyu, Bohan and Shang, Jingbo},\n  year = {2026},\n  url = {https://arxiv.org/abs/2606.11559},\n  eprint = {2606.11559},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2606.11627",
@@ -6097,7 +6098,7 @@
       "source_version": "[Submitted on 11 Jun 2026 ( v1 ), last revised 30 Jul 2026 (this version, v3)]",
       "code_status": "linked",
       "arxiv_id": "2606.13657",
-      "latest_version": "2606.13657v3",
+      "latest_version": "2606.13657v4",
       "year_month": "2026-06",
       "bibtex": "@misc{opd_323630362e3133363537,\n  title = {{Dense Supervision, Sparse Updates: On the Sparsity and Geometry of On-Policy Distillation}},\n  author = {Yu, Guo and Liu, Wenlin and Hu, Yulan and Ma, Hao-Xuan and Jiang, Jun-Peng and Ye, Han-Jia},\n  year = {2026},\n  url = {https://arxiv.org/abs/2606.13657},\n  eprint = {2606.13657},\n  archivePrefix = {arXiv}\n}"
     },
@@ -6607,7 +6608,7 @@
       "source_version": "[Submitted on 6 Jul 2026]",
       "code_status": "No repository listed",
       "arxiv_id": "2607.04751",
-      "latest_version": "2607.04751v1",
+      "latest_version": "2607.04751v2",
       "year_month": "2026-07",
       "bibtex": "@misc{opd_323630372e3034373531,\n  title = {{Trust Region Policy Distillation}},\n  author = {Xie, Zhengpeng and Zhang, Li Lyna and Xie, Zeke and Yang, Mao},\n  year = {2026},\n  url = {https://arxiv.org/abs/2607.04751},\n  eprint = {2607.04751},\n  archivePrefix = {arXiv}\n}"
     },
@@ -6759,7 +6760,7 @@
       "arxiv_id": "2607.09375",
       "latest_version": "2607.09375v1",
       "year_month": "2026-07",
-      "bibtex": "@misc{opd_323630372e3039333735,\n  title = {{Mach-Mind-4-Flash Technical Report}},\n  author = {Foundation Model Team},\n  year = {2026},\n  url = {https://arxiv.org/abs/2607.09375},\n  eprint = {2607.09375},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323630372e3039333735,\n  title = {{Mach-Mind-4-Flash Technical Report}},\n  author = {{Foundation Model Team}},\n  year = {2026},\n  url = {https://arxiv.org/abs/2607.09375},\n  eprint = {2607.09375},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2607.10805",
@@ -7175,7 +7176,7 @@
       "source_version": "[Submitted on 28 Jul 2026]",
       "code_status": "linked",
       "arxiv_id": "2607.26057",
-      "latest_version": "2607.26057v1",
+      "latest_version": "2607.26057v2",
       "year_month": "2026-07",
       "bibtex": "@misc{opd_323630372e3236303537,\n  title = {{Pass the Baton: Trajectory-Relayed On-Policy Distillation}},\n  author = {Xu, Haolei and Xu, Xiaowen and Hong, Haiwen and Ni, Zixuan and Li, Hongxing and Qiu, Yiwen and Lu, Weiming and Shen, Yongliang},\n  year = {2026},\n  url = {https://arxiv.org/abs/2607.26057},\n  eprint = {2607.26057},\n  archivePrefix = {arXiv}\n}"
     },
@@ -7825,7 +7826,7 @@
       "source_version": "[Submitted on 9 Aug 2026]",
       "code_status": "No repository listed",
       "arxiv_id": "2608.08960",
-      "latest_version": "2608.08960v1",
+      "latest_version": "2608.08960v2",
       "year_month": "2026-08",
       "bibtex": "@misc{opd_323630382e3038393630,\n  title = {{Reading is not Reasoning: Bridging the Agentic Policy Gap in Vision-Text Compression}},\n  author = {Fan, Cheng and Zhou, Junyi and Luo, Tingzhang and Xu, RongJian and Lu, Qiyanhui and Zhu, Mingjian and Chen, Hanting and Guo, Jianyuan},\n  year = {2026},\n  url = {https://arxiv.org/abs/2608.08960},\n  eprint = {2608.08960},\n  archivePrefix = {arXiv}\n}"
     },
@@ -8243,7 +8244,7 @@
       "source_version": "[Submitted on 25 Aug 2026]",
       "code_status": "Announced repository currently unavailable",
       "arxiv_id": "2609.29518",
-      "latest_version": "2609.29518v1",
+      "latest_version": "2609.29518v2",
       "year_month": "2026-08",
       "bibtex": "@misc{opd_323630392e3239353138,\n  title = {{CataOPD: Catalytic On-Policy Distillation for Large Language Model Reasoning}},\n  author = {Liu, Wenjin and Wang, Chenxi and Wang, Jiapu and Cui, Zhe and Luu, Anh Tuan and Luo, Haoran},\n  year = {2026},\n  url = {https://arxiv.org/abs/2609.29518},\n  eprint = {2609.29518},\n  archivePrefix = {arXiv}\n}"
     },
@@ -8262,6 +8263,8 @@
         "Xi, Zhiheng",
         "Liu, Boyang",
         "Shang, Junlin",
+        "Wang, Peixin",
+        "Zhang, Qi",
         "Gui, Tao",
         "Zhang, Qi",
         "Huang, Xuanjing"
@@ -8277,9 +8280,9 @@
       "source_version": "[Submitted on 26 Aug 2026 ( v1 ), last revised 27 Aug 2026 (this version, v2)]",
       "code_status": "No repository listed",
       "arxiv_id": "2608.25643",
-      "latest_version": "2608.25643v2",
+      "latest_version": "2608.25643v3",
       "year_month": "2026-08",
-      "bibtex": "@misc{opd_323630382e3235363433,\n  title = {{A Token-Level Analysis of Sampled-Token Reverse-KL On-Policy Distillation}},\n  author = {Shao, Bing and Zhang, Jiazheng and Ma, Long and Shen, Yujiong and Jin, Senjie and Guo, Xin and Yang, Yuming and Chai, Mingxu and Xi, Zhiheng and Liu, Boyang and Shang, Junlin and Gui, Tao and Zhang, Qi and Huang, Xuanjing},\n  year = {2026},\n  url = {https://arxiv.org/abs/2608.25643},\n  eprint = {2608.25643},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323630382e3235363433,\n  title = {{A Token-Level Analysis of Sampled-Token Reverse-KL On-Policy Distillation}},\n  author = {Shao, Bing and Zhang, Jiazheng and Ma, Long and Shen, Yujiong and Jin, Senjie and Guo, Xin and Yang, Yuming and Chai, Mingxu and Xi, Zhiheng and Liu, Boyang and Shang, Junlin and Wang, Peixin and Zhang, Qi and Gui, Tao and Zhang, Qi and Huang, Xuanjing},\n  year = {2026},\n  url = {https://arxiv.org/abs/2608.25643},\n  eprint = {2608.25643},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2608.26735",
@@ -8809,7 +8812,7 @@
       "arxiv_id": "2609.08368",
       "latest_version": "2609.08368v1",
       "year_month": "2026-09",
-      "bibtex": "@misc{opd_323630392e3038333638,\n  title = {{Miles v0.1: Production-Level Post-Training}},\n  author = {RadixArk and Chen, Tom and Cheng, Mao and Dong, Shi and Du, Kangrui and Jiang, Yanbin and Li, Jiajun and Li, Yiming and Lin, Tao and Su, Yusheng and Ye, Andy and Yuan, Yueming and Zeng, Zhichen},\n  year = {2026},\n  url = {https://arxiv.org/abs/2609.08368},\n  eprint = {2609.08368},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323630392e3038333638,\n  title = {{Miles v0.1: Production-Level Post-Training}},\n  author = {{RadixArk} and Chen, Tom and Cheng, Mao and Dong, Shi and Du, Kangrui and Jiang, Yanbin and Li, Jiajun and Li, Yiming and Lin, Tao and Su, Yusheng and Ye, Andy and Yuan, Yueming and Zeng, Zhichen},\n  year = {2026},\n  url = {https://arxiv.org/abs/2609.08368},\n  eprint = {2609.08368},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2609.09300",
@@ -8973,7 +8976,7 @@
       "source_version": "[Submitted on 13 Sep 2026 ( v1 ), last revised 16 Sep 2026 (this version, v2)]",
       "code_status": "linked",
       "arxiv_id": "2609.14708",
-      "latest_version": "2609.14708v2",
+      "latest_version": "2609.14708v3",
       "year_month": "2026-09",
       "bibtex": "@misc{opd_323630392e3134373038,\n  title = {{Lightning Weave: Improving the Accuracy-Efficiency Frontier of Reasoning Models through Capability Composition}},\n  author = {Wu, Yecheng and Han, Song and Cai, Han},\n  year = {2026},\n  url = {https://arxiv.org/abs/2609.14708},\n  eprint = {2609.14708},\n  archivePrefix = {arXiv}\n}"
     },
@@ -9087,7 +9090,7 @@
       "paper_url": "https://arxiv.org/abs/2609.18310",
       "description": "SEA-LION-v4.8 documents asynchronous OPD interleaved with SFT across concurrent agent environments. Token-level version tracking, staleness masking, and compressed teacher outputs specify its operating design, without an isolated comparison establishing a universal throughput advantage.",
       "objective": "Asynchronous top-k teacher matching with interleaved SFT",
-      "mechanism": "direct_opd",
+      "mechanism": "hybrid_opd",
       "home": "6",
       "code_urls": [],
       "source_version": "[Submitted on 16 Sep 2026 ( v1 ), last revised 18 Sep 2026 (this version, v3)]",
@@ -9102,7 +9105,9 @@
       "title": "Trajectory Learnability for Offline On-Policy Distillation with Imperfect Teachers",
       "authors": [
         "Ai, Yihao",
-        "Yan, Weilong"
+        "Lin, Beibei",
+        "Yan, Weilong",
+        "Zhang, Huaijian"
       ],
       "year": 2026,
       "submitted": "2026-09-16",
@@ -9115,9 +9120,9 @@
       "source_version": "[Submitted on 16 Sep 2026]",
       "code_status": "No repository listed",
       "arxiv_id": "2609.18321",
-      "latest_version": "2609.18321v1",
+      "latest_version": "2609.18321v2",
       "year_month": "2026-09",
-      "bibtex": "@misc{opd_323630392e3138333231,\n  title = {{Trajectory Learnability for Offline On-Policy Distillation with Imperfect Teachers}},\n  author = {Ai, Yihao and Yan, Weilong},\n  year = {2026},\n  url = {https://arxiv.org/abs/2609.18321},\n  eprint = {2609.18321},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323630392e3138333231,\n  title = {{Trajectory Learnability for Offline On-Policy Distillation with Imperfect Teachers}},\n  author = {Ai, Yihao and Lin, Beibei and Yan, Weilong and Zhang, Huaijian},\n  year = {2026},\n  url = {https://arxiv.org/abs/2609.18321},\n  eprint = {2609.18321},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2609.20511",
@@ -9222,7 +9227,7 @@
       "source_version": "[Submitted on 20 Sep 2026]",
       "code_status": "No repository listed",
       "arxiv_id": "2609.23377",
-      "latest_version": "2609.23377v1",
+      "latest_version": "2609.23377v2",
       "year_month": "2026-09",
       "bibtex": "@misc{opd_323630392e3233333737,\n  title = {{One to More, More to One: Category-Aware Iterative Expert Training for Software Engineering Agents}},\n  author = {Zhao, Jie and Jiang, Ziyu and Zheng, Suhang and Shan, Minghui and Xu, Xiaoxiao and Qu, Lin},\n  year = {2026},\n  url = {https://arxiv.org/abs/2609.23377},\n  eprint = {2609.23377},\n  archivePrefix = {arXiv}\n}"
     },
@@ -9253,33 +9258,33 @@
       "source_version": "[Submitted on 20 Sep 2026 ( v1 ), last revised 30 Sep 2026 (this version, v2)]",
       "code_status": "No repository listed",
       "arxiv_id": "2609.23697",
-      "latest_version": "2609.23697v2",
+      "latest_version": "2609.23697v4",
       "year_month": "2026-09",
       "bibtex": "@misc{opd_323630392e3233363937,\n  title = {{Distill What You Trust: Reliability-Aware Multi-Teacher On-Policy Distillation}},\n  author = {Sun, Jie and Zheng, Mao and Song, Mingyang and Liu, Zeyuan and Li, Gengsheng and Jiang, Houcheng and Cheng, Yilin and Feng, Bichuan and Cai, Yuchen and Fang, Junfeng and Wang, Xiang},\n  year = {2026},\n  url = {https://arxiv.org/abs/2609.23697},\n  eprint = {2609.23697},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2609.24141",
-      "title": "CLOOPD: Closing the Learner Loop in On-Policy Distillation",
+      "title": "SAVOR: Score Once, Learn Deeper in On-Policy Distillation",
       "authors": [
         "Zheng, Keye",
         "Li, Hanyu",
-        "Cheng, Zhan",
-        "Gao, Yuan"
+        "Gao, Yuan",
+        "Cheng, Zhan"
       ],
       "year": 2026,
       "submitted": "2026-09-21",
       "paper_url": "https://arxiv.org/abs/2609.24141",
-      "description": "CLOOPD compares additional student actor passes on frozen teacher-scored batches. The reported two-to-three-pass control improves the macro score without extra teacher scoring, while a matched-cap random allocator outperforms the proposed adaptive allocator.",
-      "objective": "Empirical comparison of repeated student updates using batch-fixed teacher scores and advantages; no claim of an established exact matching gradient.",
+      "description": "SAVOR scores each student batch once, calibrates teacher-mixture strength against sampled KL and a low-tail reward constraint, and reuses fixed advantages for several clipped actor-update passes. Its reported two-to-three-pass controls improve scores without further teacher scoring; a matched random allocator outperforms the proposed adaptive pass allocator.",
+      "objective": "Clipped policy updates on a reused student batch with fixed behavior log probabilities and calibrated advantages combining immediate teacher-mixture log ratios with mean future-token returns.",
       "mechanism": "analysis",
       "home": "6",
       "code_urls": [],
-      "source_version": "[Submitted on 21 Sep 2026]",
+      "source_version": "2609.24141v4",
       "code_status": "No repository listed",
       "arxiv_id": "2609.24141",
-      "latest_version": "2609.24141v1",
+      "latest_version": "2609.24141v4",
       "year_month": "2026-09",
-      "bibtex": "@misc{opd_323630392e3234313431,\n  title = {{CLOOPD: Closing the Learner Loop in On-Policy Distillation}},\n  author = {Zheng, Keye and Li, Hanyu and Cheng, Zhan and Gao, Yuan},\n  year = {2026},\n  url = {https://arxiv.org/abs/2609.24141},\n  eprint = {2609.24141},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323630392e3234313431,\n  title = {{SAVOR: Score Once, Learn Deeper in On-Policy Distillation}},\n  author = {Zheng, Keye and Li, Hanyu and Gao, Yuan and Cheng, Zhan},\n  year = {2026},\n  url = {https://arxiv.org/abs/2609.24141},\n  eprint = {2609.24141},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2609.24432",
@@ -9577,7 +9582,7 @@
       "source_version": "2606.18216v5",
       "code_status": "No repository listed",
       "arxiv_id": "2606.18216",
-      "latest_version": "2606.18216v5",
+      "latest_version": "2606.18216v6",
       "year_month": "2026-06",
       "bibtex": "@misc{opd_323630362e3138323136,\n  title = {{Zone of Proximal Policy Optimization: Teacher in Prompts, Not Gradients}},\n  author = {Byung-Kwan Lee and Ximing Lu and Shizhe Diao and Minki Kang and Saurav Muralidharan and Karan Sapra and Andrew Tao and Yu-Chiang Frank Wang and Ryo Hachiuma},\n  year = {2026},\n  url = {https://arxiv.org/abs/2606.18216},\n  eprint = {2606.18216},\n  archivePrefix = {arXiv}\n}"
     },
@@ -9688,7 +9693,7 @@
       "source_version": "2607.18850v2",
       "code_status": "No repository listed",
       "arxiv_id": "2607.18850",
-      "latest_version": "2607.18850v2",
+      "latest_version": "2607.18850v3",
       "year_month": "2026-07",
       "bibtex": "@misc{opd_323630372e3138383530,\n  title = {{MOPDA: Mixed-Trajectory On-Policy Distillation for Language-Guided Industrial Anomaly Detection}},\n  author = {Shuimu Chen and Jing Jin and Nan Su and Hongbo Xu and Zebang Cheng and Wenming Yang and Fei Ma and Guijin Wang},\n  year = {2026},\n  url = {https://arxiv.org/abs/2607.18850},\n  eprint = {2607.18850},\n  archivePrefix = {arXiv}\n}"
     },
@@ -9807,7 +9812,7 @@
       "source_version": "2608.11829v3",
       "code_status": "linked",
       "arxiv_id": "2608.11829",
-      "latest_version": "2608.11829v3",
+      "latest_version": "2608.11829v4",
       "year_month": "2026-08",
       "bibtex": "@misc{opd_323630382e3131383239,\n  title = {{Towards Understanding On-Policy Distillation through the Lens of Test-Time Scaling}},\n  author = {Xinmu Ge and Zizhuo Zhang and Yu Huang and Jianing Zhu and Lin Yuan and Wanli Gu and Weichang Wu and Weiran Huang and Bo Han and Xiaolu Zhang and Jiangchao Yao},\n  year = {2026},\n  url = {https://arxiv.org/abs/2608.11829},\n  eprint = {2608.11829},\n  archivePrefix = {arXiv}\n}"
     },
@@ -9815,7 +9820,7 @@
       "paper_id": "2608.15763",
       "title": "Training Agents to Evolve with Their Harness: TaoLive Digital Avatar Agent Technical Report",
       "authors": [
-        " TaoLive AIGC LLM Team",
+        "TaoLive AIGC LLM Team",
         "Yuhan Sun",
         "Wenhao Lin",
         "Yongdong Luo",
@@ -9839,7 +9844,7 @@
       "arxiv_id": "2608.15763",
       "latest_version": "2608.15763v5",
       "year_month": "2026-08",
-      "bibtex": "@misc{opd_323630382e3135373633,\n  title = {{Training Agents to Evolve with Their Harness: TaoLive Digital Avatar Agent Technical Report}},\n  author = { TaoLive AIGC LLM Team and Yuhan Sun and Wenhao Lin and Yongdong Luo and Yibo Hu and Meiguang Jin and Junfeng Ma and Weihang Pan and Jiaxin Zhao and Zulong Chen},\n  year = {2026},\n  url = {https://arxiv.org/abs/2608.15763},\n  eprint = {2608.15763},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323630382e3135373633,\n  title = {{Training Agents to Evolve with Their Harness: TaoLive Digital Avatar Agent Technical Report}},\n  author = {{TaoLive AIGC LLM Team} and Yuhan Sun and Wenhao Lin and Yongdong Luo and Yibo Hu and Meiguang Jin and Junfeng Ma and Weihang Pan and Jiaxin Zhao and Zulong Chen},\n  year = {2026},\n  url = {https://arxiv.org/abs/2608.15763},\n  eprint = {2608.15763},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2609.35553",
@@ -10029,7 +10034,7 @@
       "source_version": "2610.09074v1",
       "code_status": "No repository listed",
       "arxiv_id": "2610.09074",
-      "latest_version": "2610.09074v1",
+      "latest_version": "2610.09074v2",
       "year_month": "2026-10",
       "bibtex": "@misc{opd_323631302e3039303734,\n  title = {{TAP: Efficient Long-Horizon Agent Pruning via Trajectory-Anchored Recovery}},\n  author = {Yuanzhe Li and Pengxin Wang and Yuxin Ren and Jianing Deng and Jingtong Hu and Song Wang and Jingdi Chen and Huanrui Yang},\n  year = {2026},\n  url = {https://arxiv.org/abs/2610.09074},\n  eprint = {2610.09074},\n  archivePrefix = {arXiv}\n}"
     },
@@ -10158,14 +10163,15 @@
     },
     {
       "paper_id": "2610.10460",
-      "title": "Composing What Each Teacher Learned: Multi-Teacher On-Policy Distillation through Teacher-Relative Shifts",
+      "title": "Composing What Each Teacher Learned: Delta Distillation for Multi-Teacher On-Policy Learning",
       "authors": [
-        "Hejian Sang",
-        "Zhengze Zhou",
-        "Shayan Mohajer Hamidi",
-        "Xiaomin Li",
-        "Rohit Jain",
-        "Alborz Geramifard"
+        "Xu, Yuanda",
+        "Sang, Hejian",
+        "Zhou, Zhengze",
+        "Hamidi, Shayan Mohajer",
+        "Li, Xiaomin",
+        "Jain, Rohit",
+        "Geramifard, Alborz"
       ],
       "year": 2026,
       "submitted": "2026-10-07",
@@ -10174,13 +10180,15 @@
       "objective": "Multi-teacher OPD targets formed from teacher-relative logit shifts at the student initialization.",
       "mechanism": "direct_opd",
       "home": "5",
-      "code_urls": [],
-      "source_version": "2610.10460v1",
-      "code_status": "No repository listed",
+      "code_urls": [
+        "https://github.com/HJSang/Delta-MOPD"
+      ],
+      "source_version": "2610.10460v2",
+      "code_status": "Official research preview",
       "arxiv_id": "2610.10460",
-      "latest_version": "2610.10460v1",
+      "latest_version": "2610.10460v2",
       "year_month": "2026-10",
-      "bibtex": "@misc{opd_323631302e3130343630,\n  title = {{Composing What Each Teacher Learned: Multi-Teacher On-Policy Distillation through Teacher-Relative Shifts}},\n  author = {Hejian Sang and Zhengze Zhou and Shayan Mohajer Hamidi and Xiaomin Li and Rohit Jain and Alborz Geramifard},\n  year = {2026},\n  url = {https://arxiv.org/abs/2610.10460},\n  eprint = {2610.10460},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323631302e3130343630,\n  title = {{Composing What Each Teacher Learned: Delta Distillation for Multi-Teacher On-Policy Learning}},\n  author = {Xu, Yuanda and Sang, Hejian and Zhou, Zhengze and Hamidi, Shayan Mohajer and Li, Xiaomin and Jain, Rohit and Geramifard, Alborz},\n  year = {2026},\n  url = {https://arxiv.org/abs/2610.10460},\n  eprint = {2610.10460},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2610.10623",
@@ -10203,7 +10211,7 @@
       "source_version": "2610.10623v1",
       "code_status": "No repository listed",
       "arxiv_id": "2610.10623",
-      "latest_version": "2610.10623v1",
+      "latest_version": "2610.10623v2",
       "year_month": "2026-10",
       "bibtex": "@misc{opd_323631302e3130363233,\n  title = {{Recurrent Self-Improvement: Dynamic Cross-Loop On-Policy Distillation for Looped Language Models}},\n  author = {Yi Wang and Rui Qian and Yu Li and Haoyang Yao and Wenjie Wang},\n  year = {2026},\n  url = {https://arxiv.org/abs/2610.10623},\n  eprint = {2610.10623},\n  archivePrefix = {arXiv}\n}"
     },
@@ -10430,7 +10438,7 @@
       "paper_id": "2610.11451",
       "title": "SAIL: Scientific Agentic Intelligence via a Science-Aware Loop",
       "authors": [
-        " SAIL Model Team",
+        "SAIL Model Team",
         "Boyuan Sun",
         "Bryan Dai",
         "Che Liu",
@@ -10454,9 +10462,9 @@
       "source_version": "2610.11451v1",
       "code_status": "No repository listed",
       "arxiv_id": "2610.11451",
-      "latest_version": "2610.11451v1",
+      "latest_version": "2610.11451v3",
       "year_month": "2026-10",
-      "bibtex": "@misc{opd_323631302e3131343531,\n  title = {{SAIL: Scientific Agentic Intelligence via a Science-Aware Loop}},\n  author = { SAIL Model Team and Boyuan Sun and Bryan Dai and Che Liu and Chi Liu and Derek Li and Hongming Piao and Mengzhuo Chen and Xidong Wang and Yan Shu and Yinda Chen and Ziyang Zeng},\n  year = {2026},\n  url = {https://arxiv.org/abs/2610.11451},\n  eprint = {2610.11451},\n  archivePrefix = {arXiv}\n}"
+      "bibtex": "@misc{opd_323631302e3131343531,\n  title = {{SAIL: Scientific Agentic Intelligence via a Science-Aware Loop}},\n  author = {{SAIL Model Team} and Boyuan Sun and Bryan Dai and Che Liu and Chi Liu and Derek Li and Hongming Piao and Mengzhuo Chen and Xidong Wang and Yan Shu and Yinda Chen and Ziyang Zeng},\n  year = {2026},\n  url = {https://arxiv.org/abs/2610.11451},\n  eprint = {2610.11451},\n  archivePrefix = {arXiv}\n}"
     },
     {
       "paper_id": "2610.11519",
@@ -10587,7 +10595,7 @@
       "source_version": "2610.12355v1",
       "code_status": "linked",
       "arxiv_id": "2610.12355",
-      "latest_version": "2610.12355v1",
+      "latest_version": "2610.12355v2",
       "year_month": "2026-10",
       "bibtex": "@misc{opd_323631302e3132333535,\n  title = {{Distilling Routed 3D Privilege for Spatial Reasoning in Vision-Language Models}},\n  author = {Hongxing Li and Yixin Li and Dingming Li and Zixuan Wang and Yuchen Yan and Wenqi Zhang and Weiming Lu and Yongliang Shen},\n  year = {2026},\n  url = {https://arxiv.org/abs/2610.12355},\n  eprint = {2610.12355},\n  archivePrefix = {arXiv}\n}"
     },
@@ -10879,7 +10887,7 @@
       "source_version": "arXiv:2610.04950v1; submitted 2026-10-04T04:49:24Z; updated 2026-10-04T04:49:24Z",
       "code_status": "No repository listed",
       "arxiv_id": "2610.04950",
-      "latest_version": "2610.04950v1",
+      "latest_version": "2610.04950v2",
       "year_month": "2026-10",
       "bibtex": "@misc{opd_323631302e3034393530,\n  title = {{How Should Teachers Be Prepared? RL on Student-Induced States for On-Policy Distillation}},\n  author = {Xiaoyu Ma and Haoyue Liu and Zhichao Wang and Jionghao Zhu and Xiaoying Tang},\n  year = {2026},\n  url = {https://arxiv.org/abs/2610.04950},\n  eprint = {2610.04950},\n  archivePrefix = {arXiv}\n}"
     },
@@ -10908,7 +10916,7 @@
       "source_version": "arXiv:2610.05373v1; submitted 2026-10-04T17:00:16Z; updated 2026-10-04T17:00:16Z",
       "code_status": "No repository listed",
       "arxiv_id": "2610.05373",
-      "latest_version": "2610.05373v1",
+      "latest_version": "2610.05373v2",
       "year_month": "2026-10",
       "bibtex": "@misc{opd_323631302e3035333733,\n  title = {{Towards Unbiased On-Policy Distillation for Block Diffusion Language Models}},\n  author = {Zaiquan Yang and Fei Wei and Yong Wang and Yudong Han and Yiyu Li and Zhuofan Zong and Gerhard Petrus Hancke and Xiangxiang Chu and Rynson WH Lau},\n  year = {2026},\n  url = {https://arxiv.org/abs/2610.05373},\n  eprint = {2610.05373},\n  archivePrefix = {arXiv}\n}"
     },
@@ -11804,11 +11812,11 @@
       "submitted": "2026-11-22",
       "paper_url": "https://arxiv.org/abs/2611.29361",
       "description": "VIVID transfers paired contrast-image information to a medical vision-language model that sees non-contrast inputs. Visual-value information defines a direction for correcting centered teacher log-probabilities, yielding a target that guides student-generated responses without requiring contrast images at inference.",
-      "objective": "Top-k-plus-tail Jensen-Shannon matching to visually corrected targets, with weak teacher cross-entropy.",
+      "objective": "Top-k-plus-tail Jensen–Shannon matching to visually corrected targets, plus a weak, adaptively weighted Jensen–Shannon term to the contrast-enhanced-image teacher; targets and weights are detached.",
       "mechanism": "direct_opd",
       "home": "5",
       "code_urls": [],
-      "source_version": "arXiv:2611.29361v1; submitted 2026-11-22T09:55:46Z; updated 2026-11-22T09:55:46Z",
+      "source_version": "2611.29361v1",
       "code_status": "No verified repository listed",
       "arxiv_id": "2611.29361",
       "latest_version": "2611.29361v1",
