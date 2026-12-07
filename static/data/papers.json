@@ -1,6 +1,6 @@
 {
-  "updated_on": "2026-11-29",
-  "total": 397,
+  "updated_on": "2026-12-07",
+  "total": 402,
   "papers": [
     {
       "paper_id": "1011.0686",
@@ -12078,6 +12078,155 @@
       "latest_version": "2611.26954v1",
       "year_month": "2026-11",
       "bibtex": "@misc{opd_323631312e3236393534,\n  title = {{Learning Video Foresight Reasoning from Unlabeled Videos via On-Policy Self-Distillation}},\n  author = {Jingchen Sun and Jiaxing Zhang and Qingqiao Hu and Dingqiang Ye and Yuqi Jia and Yijun Liang and Di Fu and Yunjie Tian and Dongdi Zhao and Changyou Chen},\n  year = {2026},\n  url = {https://arxiv.org/abs/2611.26954},\n  eprint = {2611.26954},\n  archivePrefix = {arXiv}\n}"
+    },
+    {
+      "paper_id": "2610.21427",
+      "title": "Learning from Interaction Experience via Localized Context Distillation",
+      "authors": [
+        "Zhezheng Hao",
+        "Yongkang Yang",
+        "Xilin Xia",
+        "Jiarui Yu",
+        "Yi Liu",
+        "Fanjunduo Wei",
+        "Peijie Dong",
+        "Tianfu Wang",
+        "Qiang Lin",
+        "Can Wang",
+        "Hande Dong",
+        "Jiawei Chen"
+      ],
+      "year": 2026,
+      "submitted": "2026-10-15",
+      "paper_url": "https://arxiv.org/abs/2610.21427",
+      "description": "LoCD preserves student-generated prefixes and uses interaction feedback to localize critical spans for a privileged-context teacher to regenerate. Distillation is restricted to these corrected spans, with fresh student experience collected after each update; localization and trajectory-length comparisons examine when local correction helps.",
+      "objective": "Clipped token-distribution divergence on teacher-regenerated critical spans following student prefixes, with forward KL, reverse KL, or JSD variants.",
+      "mechanism": "hybrid_opd",
+      "home": "8",
+      "code_urls": [
+        "https://github.com/zz-haooo/LoCD"
+      ],
+      "source_version": "2610.21427v1",
+      "code_status": "Official implementation",
+      "arxiv_id": "2610.21427",
+      "latest_version": "2610.21427v1",
+      "year_month": "2026-10",
+      "bibtex": "@misc{opd_323631302e3231343237,\n  title = {{Learning from Interaction Experience via Localized Context Distillation}},\n  author = {Zhezheng Hao and Yongkang Yang and Xilin Xia and Jiarui Yu and Yi Liu and Fanjunduo Wei and Peijie Dong and Tianfu Wang and Qiang Lin and Can Wang and Hande Dong and Jiawei Chen},\n  year = {2026},\n  url = {https://arxiv.org/abs/2610.21427},\n  eprint = {2610.21427},\n  archivePrefix = {arXiv}\n}"
+    },
+    {
+      "paper_id": "2610.04272",
+      "title": "Rethinking Self-Distillation for Multi-Teacher Capability Merging",
+      "authors": [
+        "Roy Xie",
+        "Dan Friedman",
+        "Feng Nan",
+        "Yukun Huang",
+        "Zhichao Xu",
+        "Chengjiu Zhang",
+        "Jun Xu",
+        "Manaal Faruqui",
+        "Vivek Rathod",
+        "Bhuwan Dhingra"
+      ],
+      "year": 2026,
+      "submitted": "2026-10-03",
+      "paper_url": "https://arxiv.org/abs/2610.04272",
+      "description": "Re-evaluates multi-teacher capability merging among RL-trained experts sharing a base model. Across two setups, four models, and eleven benchmarks, independently tuned SFT and SoftKD baselines achieve accuracy comparable to MOPD, clarifying the dependence of on-policy gains on baseline tuning and the merging setting.",
+      "objective": "Compares teacher-trajectory NLL and forward KL with reverse KL on student-generated response prefixes under recorded teacher histories (Offline-MOPD) or live student interactions (MOPD).",
+      "mechanism": "analysis",
+      "home": "8",
+      "code_urls": [],
+      "source_version": "2610.04272v1",
+      "code_status": "Announced repository currently not publicly accessible",
+      "arxiv_id": "2610.04272",
+      "latest_version": "2610.04272v1",
+      "year_month": "2026-10",
+      "bibtex": "@misc{opd_323631302e3034323732,\n  title = {{Rethinking Self-Distillation for Multi-Teacher Capability Merging}},\n  author = {Roy Xie and Dan Friedman and Feng Nan and Yukun Huang and Zhichao Xu and Chengjiu Zhang and Jun Xu and Manaal Faruqui and Vivek Rathod and Bhuwan Dhingra},\n  year = {2026},\n  url = {https://arxiv.org/abs/2610.04272},\n  eprint = {2610.04272},\n  archivePrefix = {arXiv}\n}"
+    },
+    {
+      "paper_id": "2610.23234",
+      "title": "MultiAgent-OPD: End-to-End Training of Hierarchical Multi-Agent Systems with On-Policy Distillation",
+      "authors": [
+        "Yuhan Sun",
+        "Jiaxin Zhao",
+        "Yongdong Luo",
+        "Yibo Hu",
+        "Meiguang Jin",
+        "Junfeng Ma",
+        "Weixun Wang",
+        "Weihang Pan",
+        "Zhongan Bi"
+      ],
+      "year": 2026,
+      "submitted": "2026-10-16",
+      "paper_url": "https://arxiv.org/abs/2610.23234",
+      "description": "A frozen, task-trained teacher scores Searcher tokens on the shared student policy's own delegated rollouts, while the Leader and Answerer receive outcome-based RL updates. A matched prompted-critic comparison tests the Searcher supervision within the same hierarchy.",
+      "objective": "Sampled token-level reverse KL for Searchers, with outcome-based GRPO for the Leader and Answerer.",
+      "mechanism": "hybrid_opd",
+      "home": "7",
+      "code_urls": [],
+      "source_version": "2610.23234v2",
+      "code_status": "No verified repository listed",
+      "arxiv_id": "2610.23234",
+      "latest_version": "2610.23234v2",
+      "year_month": "2026-10",
+      "bibtex": "@misc{opd_323631302e3233323334,\n  title = {{MultiAgent-OPD: End-to-End Training of Hierarchical Multi-Agent Systems with On-Policy Distillation}},\n  author = {Yuhan Sun and Jiaxin Zhao and Yongdong Luo and Yibo Hu and Meiguang Jin and Junfeng Ma and Weixun Wang and Weihang Pan and Zhongan Bi},\n  year = {2026},\n  url = {https://arxiv.org/abs/2610.23234},\n  eprint = {2610.23234},\n  archivePrefix = {arXiv}\n}"
+    },
+    {
+      "paper_id": "2609.34036",
+      "title": "UOPD: Uncertainty-Aware Intervention for On-Policy Distillation of Multi-Turn Agents",
+      "authors": [
+        "Wenbo Zhang",
+        "Pengcheng Xu",
+        "Weizhi Du",
+        "Jing Zhang",
+        "Hengrui Cai"
+      ],
+      "year": 2026,
+      "submitted": "2026-09-27",
+      "paper_url": "https://arxiv.org/abs/2609.34036",
+      "description": "Unifies on-policy distillation and SFT through selective intervention guided by teacher uncertainty for multi-turn agents. Student turns receive reverse-KL supervision, while selected turns execute teacher actions and train with SFT using adaptive intervention thresholds.",
+      "objective": "Token-level reverse KL on student actions and SFT on teacher actions (forward KL in expectation), with turn selection guided by teacher uncertainty.",
+      "mechanism": "hybrid_opd",
+      "home": "7",
+      "code_urls": [
+        "https://github.com/onepounchman/UOPD"
+      ],
+      "source_version": "2609.34036v1",
+      "code_status": "Official implementation",
+      "arxiv_id": "2609.34036",
+      "latest_version": "2609.34036v1",
+      "year_month": "2026-09",
+      "bibtex": "@misc{opd_323630392e3334303336,\n  title = {{UOPD: Uncertainty-Aware Intervention for On-Policy Distillation of Multi-Turn Agents}},\n  author = {Wenbo Zhang and Pengcheng Xu and Weizhi Du and Jing Zhang and Hengrui Cai},\n  year = {2026},\n  url = {https://arxiv.org/abs/2609.34036},\n  eprint = {2609.34036},\n  archivePrefix = {arXiv}\n}"
+    },
+    {
+      "paper_id": "2606.18195",
+      "title": "Learning from the Self-future: On-policy Self-distillation for dLLMs",
+      "authors": [
+        "Yifu Luo",
+        "Zeyu Chen",
+        "Haoyu Wang",
+        "Xinhao Hu",
+        "Yuxuan Zhang",
+        "Zhizhou Sha",
+        "Shiwei Liu"
+      ],
+      "year": 2026,
+      "submitted": "2026-06-16",
+      "paper_url": "https://arxiv.org/abs/2606.18195",
+      "description": "d-OPSD trains a diffusion language model on its current denoising trajectories using a fixed initial-policy teacher conditioned on selected final-answer tokens generated by the student itself. Teacher-selected positions receive stepwise KL supervision; the default recipe refreshes samples and trains only on trajectories with correct final answers.",
+      "objective": "Stepwise reverse KL by default at teacher-selected top-k positions, with pointwise KL clipping and correctness-filtered student trajectories.",
+      "mechanism": "direct_opd",
+      "home": "5",
+      "code_urls": [
+        "https://github.com/xingzhejun/d-opsd-code"
+      ],
+      "source_version": "2606.18195v3",
+      "code_status": "Official implementation",
+      "arxiv_id": "2606.18195",
+      "latest_version": "2606.18195v3",
+      "year_month": "2026-06",
+      "bibtex": "@misc{opd_323630362e3138313935,\n  title = {{Learning from the Self-future: On-policy Self-distillation for dLLMs}},\n  author = {Yifu Luo and Zeyu Chen and Haoyu Wang and Xinhao Hu and Yuxuan Zhang and Zhizhou Sha and Shiwei Liu},\n  year = {2026},\n  url = {https://arxiv.org/abs/2606.18195},\n  eprint = {2606.18195},\n  archivePrefix = {arXiv}\n}"
     }
   ]
 }
